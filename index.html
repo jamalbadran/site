@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamal Badran, price pages for small businesses</title>
+<meta name="description" content="I build a page where your customer picks, sees the total, and sends you the order. You see yours before you pay.">
+<link rel="canonical" href="https://jamalbadran.com/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="theme-color" content="#cfe0dc">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jamalbadran.com/">
+<meta property="og:title" content="Let customers see your price">
+<meta property="og:description" content="I build a page where your customer picks, sees the total, and sends you the order. You see yours before you pay.">
+<meta property="og:image" content="https://jamalbadran.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Let customers see your price. Price pages by Jamal Badran.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Bricolage;font-weight:500;font-display:swap;src:url(fonts/bricolage-grotesque-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Bricolage;font-weight:700;font-display:swap;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Hanken;font-weight:400;font-display:swap;src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Hanken;font-weight:600;font-display:swap;src:url(fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2")}
+:root{--wall:#cfe0dc;--ink:#10302c;--soft:#3f5c57;--paper:#fff;--mark:#ffd23f;--rule:#a9c3bd}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 18px/1.55 Hanken,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ol,ul,dl,dd,fieldset{margin:0;padding:0;border:0}ol,ul{list-style:none}
+h1,h2,h3{font-family:Bricolage,system-ui,sans-serif;font-weight:700;letter-spacing:-.022em;line-height:1.04;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-top:26px;padding-bottom:26px}
+.top b{font-family:Bricolage;font-weight:700;font-size:21px;letter-spacing:-.01em}
+.top nav{display:flex;gap:26px;font-weight:600;font-size:17px}
+/* the price list and the till slip */
+.ask{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:72px;align-items:start;padding-top:34px;padding-bottom:104px}
+h1{font-size:clamp(44px,6.7vw,84px);letter-spacing:-.035em;line-height:.98}
+.lead{max-width:33em;margin:24px 0 40px;font-size:20px;line-height:1.5}
+legend{font-weight:600;padding:0;margin-bottom:6px}
+.kind label{position:relative;display:flex;align-items:center;min-height:54px;border-top:1px solid var(--rule);font:500 clamp(21px,2.3vw,26px)/1.15 Bricolage,sans-serif;letter-spacing:-.012em;cursor:pointer;padding:9px 0}
+.kind label:last-child{border-bottom:1px solid var(--rule)}
+.kind input,.place input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.kind span{padding:2px 9px;margin-left:-9px}
+.kind i{margin-left:auto;padding-left:16px;font:600 18px/1.2 Hanken,sans-serif;letter-spacing:0;color:var(--soft);white-space:nowrap}.kind input:checked~i{color:var(--ink)}
+.kind input:checked+span{background:var(--mark)}
+.kind label:has(:focus-visible),.place label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.place{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin-top:26px}
+.place legend{float:left;margin:0 14px 0 0}
+.place label{position:relative;cursor:pointer}.place span{display:block;padding:9px 12px;font-weight:600}
+.place input:checked+span{background:var(--mark)}
+.slip{position:relative;background:var(--paper);padding:30px 28px 44px;margin-top:10px;
+ --t:11px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--t)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--t)) 100%}
+.slip h2{font-size:25px;line-height:1.12;min-height:2.24em}
+.slip dl{margin-top:16px}
+.slip dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:12px 0;border-top:1px dashed #9fb4af}
+.slip dt{color:var(--soft)}.slip dd{font-weight:600;text-align:right}
+.slip .now{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);align-items:center;padding:16px 0}.slip .now+div{border-top:0}
+.slip .now dt{color:var(--ink);font-weight:600}.slip .now dd{font:700 50px/1 Bricolage,sans-serif;letter-spacing:-.04em}
+.slip .none{padding:14px 0 4px;min-height:166px}
+.go{display:block;width:100%;margin-top:20px;padding:16px 18px;background:var(--ink);color:#fff;text-align:center;font-weight:600;font-size:18px;text-decoration:none}
+.go:hover{background:#1c4a44}.slip small{display:block;margin-top:14px;font-size:15.5px;line-height:1.45;color:var(--soft)}
+.or{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 14px;margin-top:14px;padding-top:12px;border-top:1px dashed #9fb4af;font-size:15.5px;color:var(--soft)}.or b{color:var(--ink);font-weight:600;white-space:nowrap}
+.or button{min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:600 15.5px Hanken,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+/* examples */
+.ex{background:var(--ink);color:#eef6f4;padding:92px 0 100px}
+.ex h2,.how h2,.who h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.03em}
+.ex .w>p{max-width:36em;margin:18px 0 48px;color:#c4d8d4}
+.ex ul{display:grid;grid-template-columns:7fr 5fr;gap:52px 40px}
+.ex li:nth-child(3){grid-column:1}.ex li:nth-child(4){grid-column:2}
+.ex a{display:block;text-decoration:none}.ex img{display:block;width:100%;height:auto;aspect-ratio:1100/760;object-fit:cover;object-position:top}
+.ex h3{font-size:24px;line-height:1.15;margin-top:18px;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:#5d837c}
+.ex a:hover h3{text-decoration-color:var(--mark)}.ex li p{margin-top:7px;color:#c4d8d4;font-size:17px;max-width:32em}
+.ex :focus-visible{outline-color:var(--mark)}
+/* steps, and who */
+.how{padding:96px 0 90px}.how ol{counter-reset:s;margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+.how li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+.how li::before{content:counter(s);font:700 34px/1 Bricolage,sans-serif;display:block;margin-bottom:12px}
+.how h3{font-size:22px;margin-bottom:8px}.how li p{font-size:17px;color:var(--soft)}
+.who{background:var(--paper);padding:92px 0}
+.who .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px}
+.who .say p{max-width:34em}.who .say p+p{margin-top:16px}
+.who dl{border-bottom:1px solid var(--rule)}.who dl div{border-top:1px solid var(--rule);padding:18px 0}
+.who dt{font:700 21px/1.2 Bricolage,sans-serif;letter-spacing:-.012em;margin-bottom:6px}.who dl dd{color:var(--soft);max-width:36em}
+.who h2{margin-bottom:26px}
+footer{padding:44px 0 56px}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+footer a{font-weight:600}
+@media (max-width:900px){.ask{grid-template-columns:minmax(0,1fr);gap:44px;padding-top:14px;padding-bottom:72px}.slip{margin-top:0}
+ .ex ul{grid-template-columns:minmax(0,1fr);gap:44px}.ex li:nth-child(n){grid-column:1}.how ol{grid-template-columns:minmax(0,1fr);gap:28px}
+ .who .w{grid-template-columns:minmax(0,1fr);gap:48px}.ex,.how,.who{padding-top:68px;padding-bottom:72px}.lead{font-size:19px;margin-bottom:32px}.w{padding-left:20px;padding-right:20px}}
+@media (max-width:460px){.place legend{float:none;width:100%;margin-bottom:2px}.place{margin-left:-0px}.place span{padding:9px 11px}.top nav{gap:18px}}
+</style>
+</head>
+<body>
+<header class="w top"><b>Jamal Badran</b><nav><a href="#examples">Examples</a><a id="mail0" href="#">Email me</a></nav></header>
+<main>
+<section class="w ask">
+  <form id="f" onsubmit="return false">
+    <h1>Let customers see your price</h1>
+    <p class="lead">I build a page where they pick what they want, watch the total move, and send you the order. Here is mine, for my own prices.</p>
+    <fieldset class="kind"><legend>What do you sell?</legend>
+      <label><input type="radio" name="k" value="wedding" checked><span>Wedding catering</span><i data-c="wedding"></i></label>
+      <label><input type="radio" name="k" value="food"><span>Ramadan boxes and Eid trays</span><i data-c="food"></i></label>
+      <label><input type="radio" name="k" value="travel"><span>Umrah trips for families</span><i data-c="travel"></i></label>
+      <label><input type="radio" name="k" value="trade"><span>Trade orders from a price list</span><i data-c="trade"></i></label>
+      <label><input type="radio" name="k" value="other"><span>Something else</span><i data-c="other"></i></label>
+    </fieldset>
+    <fieldset class="place"><legend>Where are you?</legend>
+      <label><input type="radio" name="p" value="uk" checked><span>UK</span></label>
+      <label><input type="radio" name="p" value="us"><span>US</span></label>
+      <label><input type="radio" name="p" value="ca"><span>Canada</span></label>
+      <label><input type="radio" name="p" value="au"><span>Australia</span></label>
+    </fieldset>
+  </form>
+  <aside class="slip" aria-live="polite">
+    <h2 id="t"></h2><div id="b"></div>
+    <a class="go" id="go" href="#"></a>
+    <small id="s"></small>
+    <p class="or"><span>Or write to <b id="addr"></b></span><button type="button" id="cp">Copy address</button></p>
+    <noscript>Write to hello@jamalbadran.com and tell me what you sell.</noscript>
+  </aside>
+</section>
+
+<section class="ex" id="examples"><div class="w">
+  <h2>Try one</h2>
+  <p>These four are working pages. The businesses and their prices are made up, so press anything.</p>
+  <ul>
+    <li><a href="examples/wedding-catering.html"><img loading="lazy" src="img/wedding-catering.jpg" alt="Wedding catering page with a guest slider set to 250" width="1100" height="760"><h3>A wedding caterer</h3></a><p>Move the guests, pick a menu, add waiting staff. The total follows.</p></li>
+    <li><a href="examples/family-travel.html"><img loading="lazy" src="img/family-travel.jpg" alt="Travel page with dates, hotels and family size" width="1100" height="760"><h3>A travel agency</h3></a><p>Two adults and a child, three beds, four stars. One price for the family.</p></li>
+    <li><a href="examples/ramadan-boxes.html"><img loading="lazy" src="img/ramadan-boxes.jpg" alt="Restaurant order page with boxes and a pickup time" width="1100" height="760"><h3>A restaurant in Ramadan</h3></a><p>Boxes, the evening, and a pickup time before maghrib.</p></li>
+    <li><a href="examples/trade-orders.html"><img loading="lazy" src="img/trade-orders.jpg" alt="Trade order page with a price list and quantities" width="1100" height="760"><h3>A tea wholesaler</h3></a><p>A long price list that shops can order from.</p></li>
+  </ul>
+</div></section>
+
+<section class="how"><div class="w">
+  <h2>How it goes</h2>
+  <ol>
+    <li><h3>You send prices</h3><p>A photo of your menu or a spreadsheet is fine.</p></li>
+    <li><h3>I build your page</h3><p>Your name, your prices, your rules, like cheaper over 200 guests.</p></li>
+    <li><h3>You try it</h3><p>On your phone, before you pay anything. Tell me what's wrong and I fix it.</p></li>
+    <li><h3>You decide</h3><p>If you keep it, you get a link for your site, WhatsApp and Instagram.</p></li>
+  </ol>
+</div></section>
+
+<section class="who"><div class="w">
+  <div class="say"><h2>Who's writing to you</h2>
+    <p>I'm Jamal Badran. I build these pages, and I'm the one you deal with from the first email on.</p>
+    <p>If I wrote to you first, I'd been through your site the way a customer would, looking for a total, and couldn't get one. If it isn't for you, tell me and I won't write again.</p></div>
+  <dl>
+    <div><dt>Do you take a cut of my orders?</dt><dd>No. You pay for the page and that's all.</dd></div>
+    <div><dt>Who changes the prices?</dt><dd>I do. Send me the new ones by email.</dd></div>
+    <div><dt>Can I stop?</dt><dd>Whenever you like. Tell me and the page comes down.</dd></div>
+    <div><dt>How do I pay?</dt><dd>I send you a payment request through Payoneer, after you've seen your page and said yes.</dd></div>
+  </dl>
+</div></section>
+</main>
+<footer><div class="w"><span>Jamal Badran</span><a id="mail1" href="#"></a></div></footer>
+<script>
+(function(){
+"use strict";
+const MAIL="hello@jamalbadran.com";
+const $=i=>document.getElementById(i);
+const NAME={wedding:"A price page for a wedding caterer",food:"An order page for boxes and trays",travel:"A family price page for Umrah trips",trade:"An order page for your price list",other:"A page for something else"};
+const MINE={wedding:"a price page for my wedding catering",food:"an order page for my boxes and trays",travel:"a price page for my Umrah trips",trade:"an order page for my price list",other:"a page like this for my business"};
+/* first payment, what it covers, then the monthly price */
+const P={wedding:{uk:["£149","First three months","£49 a month"],ca:["C$275","First three months","C$55 a month"]},
+ food:{uk:["£99","From now until after Eid","£49 a month"],us:["US$129","From now until after Eid","US$39 a month"],ca:["US$129","From now until after Eid","US$39 a month"]},
+ travel:{uk:["£149","From now until Ramadan ends","£20 a month"],us:["US$199","From now until Ramadan ends",""],ca:["US$199","From now until Ramadan ends",""],au:["A$290","From now until Ramadan ends","A$39 a month"]},
+ trade:{uk:["£230","Building the page","£30 a month"]}};
+const PLACE={uk:"the UK",us:"the US",ca:"Canada",au:"Australia"};
+const link=(sub,body)=>"mailto:"+MAIL+"?subject="+encodeURIComponent(sub)+(body?"&body="+encodeURIComponent(body):"");
+function draw(){
+  const k=document.querySelector("[name=k]:checked").value,p=document.querySelector("[name=p]:checked").value,r=(P[k]||{})[p];
+  document.querySelectorAll("[data-c]").forEach(e=>{const x=(P[e.dataset.c]||{})[p];e.textContent=x?x[0]:"Ask me"});
+  $("t").textContent=NAME[k];
+  if(r){
+    $("b").innerHTML=`<dl><div><dt>To see yours</dt><dd>Nothing</dd></div><div class="now"><dt>${r[1]}</dt><dd>${r[0]}</dd></div><div><dt>After that, if you keep it</dt><dd>${r[2]||"Ask me"}</dd></div></dl>`;
+    $("go").textContent="Email me this";
+    $("s").textContent="It opens your email with these choices written in. Attach your prices if you have them.";
+    $("go").href=link(NAME[k],`Hello Jamal,\n\nI'd like to see ${MINE[k]}. I'm in ${PLACE[p]}.\nPrice on your page: ${r[0]} (${r[1][0].toLowerCase()+r[1].slice(1)})${r[2]?`, then ${r[2]}`:""}.\n\nMy business and website:\n\n`);
+  }else{
+    $("b").innerHTML=`<p class="none">I don't have a set price for this${k==="other"?"":" in "+PLACE[p]} yet. Tell me what you sell and send me your price list. I'll tell you what it costs, or that I can't do it.</p>`;
+    $("go").textContent="Ask me for a price";$("s").textContent="It opens your email.";
+    $("go").href=link(k==="other"?"A price page for my business":NAME[k],`Hello Jamal,\n\nHow much would ${MINE[k]} be? I'm in ${PLACE[p]}.${k==="other"?"\n\nI sell:":""}\n\nMy business and website:\n\n`);
+  }
+}
+$("mail0").href=$("mail1").href=link("A price page");$("mail1").textContent=$("addr").textContent=MAIL;
+$("cp").onclick=()=>{const ok=()=>{$("cp").textContent="Copied";setTimeout(()=>$("cp").textContent="Copy address",2000)},hand=()=>{const r=document.createRange();r.selectNodeContents($("addr"));const s=getSelection();s.removeAllRanges();s.addRange(r)};navigator.clipboard?navigator.clipboard.writeText(MAIL).then(ok,hand):hand()};
+$("f").addEventListener("input",draw);draw();
+})();
+</script>
+</body>
+</html>
