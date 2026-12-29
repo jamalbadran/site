@@ -52,7 +52,7 @@ label,.lab{font-weight:620;line-height:1.4}.hint{color:#466257;font-size:16.5px;
 .tool :focus-visible{outline-color:var(--green)}
 .in{width:100%;min-height:52px;margin-top:11px;padding:10px 16px;border:1.5px solid #7f9e91;border-radius:10px;background:#fff;color:var(--ink)}.in::placeholder{color:#5f776c}
 .q{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:11px;padding:14px 14px 14px 18px;border-radius:10px;background:var(--night);color:#d8f6e7}
-#m{display:block;margin-top:14px;text-align:left}#mb{margin-top:16px}#mb .hint:last-child:empty{display:none}
+#mb .next{display:block;margin-top:12px}#m{display:block;margin-top:14px;text-align:left}#mb{margin-top:16px}#mb .hint:last-child:empty{display:none}
 .q code{max-height:148px;overflow:auto;font:15px/1.55 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}.q button{min-width:88px;min-height:44px;border:0;border-radius:8px;background:var(--mint);color:var(--ink);font-weight:660;cursor:pointer}.q button:hover{background:#d2fbe6}.q :focus-visible{outline-color:#fff}
 .nrow{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}.nrow .in{max-width:170px}
 .link{min-height:44px;margin-top:11px;padding:0;border:0;background:none;color:var(--green);font-weight:620;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
@@ -81,7 +81,7 @@ table{border-collapse:collapse;width:100%;text-align:left}.queue th{font-weight:
 /* the test */
 .test{padding:120px 0 124px;background:radial-gradient(900px 620px at 12% 0,#12936a 0,rgba(18,147,106,0) 70%),linear-gradient(120deg,#00734d,#005a3c)}
 .test .t{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:end}.test .t p{color:#d3f2e4;font-size:19px}
-.prop{display:grid;grid-template-columns:92fr 8fr;gap:5px;height:104px;margin-top:56px}.prop i{display:block;background:var(--mint);border-radius:14px 3px 3px 14px}.prop i+i{background:var(--amber);border-radius:3px 14px 14px 3px}
+.prop{display:grid;grid-template-columns:97fr minmax(16px,3fr);gap:5px;height:104px;margin-top:56px}.prop i{display:block;background:var(--mint);border-radius:14px 3px 3px 14px}.prop i+i{background:var(--amber);border-radius:3px 14px 14px 3px}
 .pk{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 48px;margin-top:22px}.pk b{display:block;font-weight:620;font-size:27px;line-height:1.2;letter-spacing:-.02em}.pk span{color:#d3f2e4}.pk div+div{text-align:right}
 /* what sets it apart */
 .why{padding:128px 0 132px;background:linear-gradient(180deg,#06281d,#0a3b2a)}
@@ -107,7 +107,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
 @media (max-width:760px){body{font-size:17px}.w{padding:0 20px}nav{padding:16px 0;gap:12px}.brand{font-size:19px;gap:10px}
  .hero{min-height:0}.say{padding:34px 0 524px}.say p{font-size:19px;margin-top:20px}.go .btn{flex:1 1 100%}
  .hud{left:20px;right:20px;bottom:26px;display:grid;gap:14px}.hud>div{min-width:0}.hud output{font-size:34px}.seg{display:flex}.seg label{flex:1}.seg span{justify-content:center;text-align:center;padding:6px 8px;font-size:15px}
- .tool{padding-bottom:72px}.do,.out{padding:30px 22px 34px}.do h2{font-size:29px}.steps>li{grid-template-columns:40px minmax(0,1fr)}.q{grid-template-columns:minmax(0,1fr)}.q button{width:100%}
+ .tool{padding-bottom:72px}.do,.out{padding:150px 22px 34px}.marks{height:140px}.do h2{font-size:29px}.steps>li{grid-template-columns:40px minmax(0,1fr)}.q{grid-template-columns:minmax(0,1fr)}.q button{width:100%}
  form .f{flex-direction:column;border-radius:18px;padding:6px}form .btn{border-radius:13px}
  .queue,.test,.why,.faq,.last{padding:80px 0}.bar1{padding:16px}.bar1 .seg{width:100%}thead{position:absolute;left:-9999px}.queue tr{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;padding:15px 16px;border-top:1px solid rgba(171,245,209,.13)}.queue td{padding:0;border:0}.queue td:last-child{grid-column:1/-1;width:auto;margin-top:7px}
  .cmp tbody th{display:block;width:auto;padding:26px 0 10px;border:0;font-size:21px}.cmp td{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;width:auto;padding:11px 0;border-top:1px solid rgba(171,245,209,.13)}.cmp td::before{content:attr(data-h);font-size:15.5px;color:var(--mist)}.cmp td:last-child{padding:14px;margin-top:4px;border:0;border-radius:12px!important}.cmp td:last-child::before{color:#235442;font-weight:600}.also{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:44px}
@@ -127,7 +127,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
   </div>
  </div>
  <div class="hud">
-  <div><output id="cnt">9,862 links</output><small id="cap">Each light is 12 links from my test</small></div>
+  <div><output id="cnt">19,148 links</output><small id="cap">Each light is 24 links from my test</small></div>
   <fieldset class="seg"><legend class="sr">Show the links</legend>
    <label><input type="radio" name="s" value="0" checked><span>Linked</span></label><label><input type="radio" name="s" value="1"><span>Deleted</span></label><label><input type="radio" name="s" value="2"><span>Scanned</span></label></fieldset>
  </div>
@@ -139,8 +139,8 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
   <h2>Count your blank tickets</h2>
   <ol class="steps">
    <li><div><label for="f">Name of your Assets field</label><p class="hint">Spelled the way it appears on a ticket.</p><input class="in" type="text" id="f" placeholder="Affected hardware" autocomplete="off" spellcheck="false"></div></li>
-   <li><div><span class="lab">Search for this in Jira Cloud</span><p class="hint">Open the work item search and switch to JQL. It only reads. Use an account that can see all your assets, or hidden ones will count as deleted.</p><div class="q"><code id="q"></code><button id="c" type="button">Copy</button></div><button class="link" id="m" type="button" aria-expanded="false" aria-controls="mb">Jira says there are too many assets</button><div id="mb" hidden><label for="h">Highest number in your asset keys</label><p class="hint">For LAP-48210, enter 48210. The search is then split into parts Jira accepts.</p><input class="in" type="number" id="h" min="1" inputmode="numeric" placeholder="48210"><p class="hint" id="hw" role="status"></p></div></div></li>
-   <li><div><label for="n">How many tickets did it find?</label><div class="nrow"><input class="in" type="number" id="n" min="0" inputmode="numeric" placeholder="0"><button class="link" id="k" type="button">I can't check right now</button></div></div></li>
+   <li><div><span class="lab">Search for this in Jira Cloud</span><p class="hint">Open the work item search and switch to JQL. It only reads. Use an account that can see all your assets, or hidden ones will count as deleted.</p><div class="q"><code id="q"></code><button id="c" type="button">Copy</button></div><button class="link" id="m" type="button" aria-expanded="false" aria-controls="mb">Jira shows an error</button><div id="mb" hidden><p class="hint">Jira refuses this search on a site with more than 10,000 assets. It works in smaller parts.</p><label for="h" class="next">Highest number in your asset keys</label><p class="hint">For LAP-48210, enter 48210. If the error stays, leave your email. The scan has another way to check.</p><input class="in" type="number" id="h" min="1" inputmode="numeric" placeholder="48210"><p class="hint" id="hw" role="status"></p></div></div></li>
+   <li><div><label for="n">How many tickets did it find?</label><p class="hint">Tickets that lost only some of their assets aren't in it, so the real number can be higher.</p><div class="nrow"><input class="in" type="number" id="n" min="0" inputmode="numeric" placeholder="0"><button class="link" id="k" type="button">I can't check right now</button></div></div></li>
   </ol>
  </div>
  <div class="out" id="r">
@@ -167,9 +167,9 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
 </div></section>
 
 <section class="test" id="test"><div class="w">
- <div class="t"><h2>92% of the lost links traced, with no backup</h2><p>I tested this on a site where 8,340 tickets had lost their assets. The links there broke when the site was copied, so your result may be lower. The free scan shows your own numbers before you decide anything.</p></div>
- <div class="prop" role="img" aria-label="Of 9,862 lost links, 9,064 were traced to a named asset and 798 to a number."><i></i><i></i></div>
- <div class="pk"><div><b>9,064 traced to a named asset</b><span>Nothing had been backed up before.</span></div><div><b>798 traced to a number</b><span>An old export with asset keys gives you the name.</span></div></div>
+ <div class="t"><h2>97% of the lost links traced, with no backup</h2><p>I ran the scan on a test site where 8,340 tickets had lost their assets. The links there broke when the site was copied, so your result may be lower. The free scan shows your own numbers before you decide anything.</p></div>
+ <div class="prop" role="img" aria-label="Of 19,148 lost links, 18,533 were traced to a named asset and 615 to a number."><i></i><i></i></div>
+ <div class="pk"><div><b>18,533 traced to a named asset</b><span>Nothing had been backed up before.</span></div><div><b>615 traced to a number</b><span>An old export with asset keys gives you the name.</span></div></div>
 </div></section>
 
 <section class="why" id="why"><div class="w">
@@ -178,7 +178,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
  <table class="cmp">
   <thead><tr><th scope="col"><span class="sr">Question</span></th><th scope="col">Making the asset again</th><th scope="col">A backup app</th><th scope="col">AssetsVault</th></tr></thead>
   <tbody>
-   <tr><th scope="row">Nothing was backed up</th><td data-h="By hand">The tickets stay blank</td><td data-h="Backup app">It can't help, it needs an earlier backup</td><td data-h="AssetsVault">Links can still be traced, 92% in my test</td></tr>
+   <tr><th scope="row">Nothing was backed up</th><td data-h="By hand">The tickets stay blank</td><td data-h="Backup app">It can't help, it needs an earlier backup</td><td data-h="AssetsVault">Links can still be traced, 97% in my test</td></tr>
    <tr><th scope="row">Links on the tickets</th><td data-h="By hand">You edit them one at a time</td><td data-h="Backup app">Some apps relink them, some leave it to you</td><td data-h="AssetsVault">Traced in the free scan, put back as the paid step</td></tr>
    <tr><th scope="row">First step</th><td data-h="By hand">Find out what each ticket was about</td><td data-h="Backup app">Install it and wait for the first backup</td><td data-h="AssetsVault">Count your blank tickets today, nothing to install</td></tr>
    <tr><th scope="row">Your data</th><td data-h="By hand">Stays in your site</td><td data-h="Backup app">Usually copied to the vendor's servers</td><td data-h="AssetsVault">Designed to stay in your Atlassian site</td></tr>
@@ -194,7 +194,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
 <section class="faq" id="faq"><div class="w">
  <h2>Before you leave your email</h2>
  <dl>
-  <div><dt>Is the scan available now?</dt><dd>Not yet. It's being built, and everyone who leaves an email gets it before it's public. The count on this page works today.</dd></div>
+  <div><dt>Is the scan available now?</dt><dd>Not yet. It's in its last tests, and everyone who leaves an email gets it before it's public. The count on this page works today.</dd></div>
   <div><dt>What will it cost?</dt><dd>The scan is free. Putting the links back will be paid, and you'll see the price and your numbers first.</dd></div>
   <div><dt>Where does our data go?</dt><dd>The app is designed to run inside your own Atlassian site, without an outside server. This page stores your email, the field name, the number you enter and the time you sent them. Nothing else.</dd></div>
   <div><dt>Who is behind AssetsVault?</dt><dd>Jamal Badran, an independent developer. Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and you'll get an answer from me.</dd></div>
@@ -219,11 +219,11 @@ $("tr").innerHTML = [["SD-2214","Screen flickers after update","LAP-459"],["SD-2
  .map(([k,s,a,x]) => `<tr${x?' class="num"':""}><td>${k}</td><td>${s}</td><td><span class="cell"><i class="a">${a}</i><i class="b"></i><i class="c">Number 1187, name needed</i></span></td></tr>`).join("");
 document.querySelectorAll('input[name=v]').forEach(r => r.addEventListener("change", () => $("tb").dataset.v = r.value));
 
-/* hero: every light is 12 of the 9,862 links in the test */
-const N = 822, K = 13, cv = $("sky"), g = cv.getContext("2d");
-let W, H, P = [], A = [], state = 0, t0 = 0, seen = true, raf = 0, shown = 9862;
+/* hero: every light is 24 of the 19,148 links in the test */
+const N = 798, U = 26, K = 13, cv = $("sky"), g = cv.getContext("2d");
+let W, H, P = [], A = [], state = 0, t0 = 0, seen = true, raf = 0, shown = 19148;
 const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(77);
-const order = Array.from({ length: N }, (_, i) => i).map(i => [rnd(), i]).sort((a, b) => a[0] - b[0]).map(x => x[1]), unnamed = new Set(order.slice(0, 66));
+const order = Array.from({ length: N }, (_, i) => i).map(i => [rnd(), i]).sort((a, b) => a[0] - b[0]).map(x => x[1]), unnamed = new Set(order.slice(0, U));
 function lay() {
   const b = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = b.width; H = b.height; cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
   const m = W < 760, sp = m ? .98 : .9, cx = m ? W * .5 : W * .545, cy = m ? H - 520 : (H + 96) / 2, r1 = m ? 345 : (H - 150) / 2 / Math.sin(sp), r0 = m ? 118 : r1 * .3, a0 = m ? Math.PI * .5 : 0, ex = m ? 1 : Math.max(1, Math.min(1.35, (W * 1.0 - cx) / r1)), rings = m ? 15 : 17;
@@ -245,11 +245,11 @@ function frame(now) {
   for (const p of P) { const am = p.un && state === 2, v = p.v; g.save(); g.translate(p.x, p.y); g.rotate(p.a); g.fillStyle = am ? `rgba(255,197,101,${.22 + .78 * v})` : `rgba(${171 + 40 * v},${245},${209 + 20 * v},${.15 + .8 * v})`; g.fillRect(-4.5, -2, 9, 4); g.restore() }
   for (const n of A) { if (n.v > .02) { const r = 26 * n.v, gr = g.createRadialGradient(n.x, n.y, 0, n.x, n.y, r); gr.addColorStop(0, `rgba(171,245,209,${.6 * n.v})`); gr.addColorStop(1, "rgba(171,245,209,0)"); g.fillStyle = gr; g.beginPath(); g.arc(n.x, n.y, r, 0, 7); g.fill() } g.beginPath(); g.arc(n.x, n.y, 6, 0, 7); g.fillStyle = `rgba(255,255,255,${n.v})`; g.fill(); g.lineWidth = 1.5; g.strokeStyle = `rgba(171,245,209,${.28 + .5 * n.v})`; g.stroke() }
   if (state === 2 && sw < 1.12) { const a = P.a0 + (sw - .5) * 2 * P.sp, x = Math.cos(a) * P.ex, y = Math.sin(a), gr = g.createLinearGradient(P.cx, P.cy, P.cx + x * P.r1 * 1.04, P.cy + y * P.r1 * 1.04); gr.addColorStop(0, "rgba(255,255,255,0)"); gr.addColorStop(1, "rgba(255,255,255,.95)"); g.strokeStyle = gr; g.lineWidth = 2.5; g.beginPath(); g.moveTo(P.cx, P.cy); g.lineTo(P.cx + x * P.r1 * 1.04, P.cy + y * P.r1 * 1.04); g.stroke() }
-  const full = state === 2 ? 9064 : 9862, part = state === 2 ? N - 66 : N; $("cnt").textContent = fmt(sum / part * full) + (state === 2 ? " links traced" : " links");
+  const full = state === 2 ? 18533 : 19148, part = state === 2 ? N - U : N; $("cnt").textContent = fmt(sum / part * full) + (state === 2 ? " links traced" : " links");
   if (t < 4 && seen) raf = requestAnimationFrame(frame);
 }
 const kick = () => { if (!raf) raf = requestAnimationFrame(frame) };
-function go(s) { state = s; t0 = performance.now(); document.querySelector(`input[name=s][value="${s}"]`).checked = true; $("cap").textContent = ["Each light is 12 links from my test", "The tickets are still there, but blank", "The amber ones are known by number only"][s]; kick() }
+function go(s) { state = s; t0 = performance.now(); document.querySelector(`input[name=s][value="${s}"]`).checked = true; $("cap").textContent = ["Each light is 24 links from my test", "The tickets are still there, but blank", "The amber ones are known by number only"][s]; kick() }
 let auto = [];
 document.querySelectorAll('input[name=s]').forEach(r => r.addEventListener("change", () => { auto.forEach(clearTimeout); go(+r.value) }));
 addEventListener("resize", () => { lay(); kick() });
