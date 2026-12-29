@@ -122,7 +122,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
   <nav aria-label="Main"><span class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</span><a href="#lost">What you lose</a><a href="#why">Why AssetsVault</a><a href="#test">Test result</a><a href="#faq">Questions</a><a class="btn" href="#check">Count my tickets</a></nav>
   <div class="say">
    <h1>Delete one asset, and its tickets go blank</h1>
-   <p>Jira drops the link from every ticket that pointed to it. Making the asset again doesn't bring the link back. AssetsVault will tell you what those tickets were about.</p>
+   <p>Jira drops the link from every ticket that pointed to it. Making the asset again doesn't bring the link back. The free scan tells you what those tickets were about.</p>
    <div class="go"><a class="btn" href="#check">Count my blank tickets</a><a class="btn line" href="#test">See the test</a></div>
   </div>
  </div>
@@ -194,15 +194,15 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
 <section class="faq" id="faq"><div class="w">
  <h2>Before you leave your email</h2>
  <dl>
-  <div><dt>Is the scan available now?</dt><dd>Not yet. It's in its last tests, and everyone who leaves an email gets it before it's public. The count on this page works today.</dd></div>
+  <div><dt>Is the scan available now?</dt><dd>Yes. Leave your email and I'll send you the install link. A Jira admin installs it, and it only reads. The largest site I've run it on had 8,340 blank tickets.</dd></div>
   <div><dt>What will it cost?</dt><dd>The scan is free. Putting the links back will be paid, and you'll see the price and your numbers first.</dd></div>
-  <div><dt>Where does our data go?</dt><dd>The app is designed to run inside your own Atlassian site, without an outside server. This page stores your email, the field name, the number you enter and the time you sent them. Nothing else.</dd></div>
+  <div><dt>Where does our data go?</dt><dd>The scan runs inside your own Atlassian site, without an outside server. This page stores your email, the field name, the number you enter and the time you sent them. Nothing else.</dd></div>
   <div><dt>Who is behind AssetsVault?</dt><dd>Jamal Badran, an independent developer. Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and you'll get an answer from me.</dd></div>
  </dl>
 </div></section>
 
 <section class="last"><div class="w"><div class="in2">
- <h2>Be first to run the free scan</h2><p>One email when it's ready, and the search to count your tickets today.</p>
+ <h2>Run the free scan on your site</h2><p>I'll email you the install link. A Jira admin can remove the app at any time.</p>
  <form class="sign" novalidate><label class="sr" for="e2">Work email</label><div class="f"><input type="email" id="e2" name="email" autocomplete="email" placeholder="you@company.com" required><button class="btn" type="submit">Get the free scan</button></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="said" role="status" hidden></p></form>
  <p class="promise">Reply "stop" at any time and I'll delete your address.</p>
 </div></div></section>
@@ -271,12 +271,12 @@ const show = (a, b, f) => { $("big").textContent = a; $("txt").textContent = b; 
 $("n").addEventListener("input", () => { const v = $("n").value; if (v === "" || +v < 0) { show("Your number shows here", "The check takes about a minute. There's nothing to install, and nobody gets access to your site.", 0); marks(0); return } const n = Math.floor(+v); marks(n);
   if (!n) show("This field is fine", "Check your other Assets fields too. If you'd like the scan for the day something is deleted, leave your email.", 1);
   else show(n === 1 ? "1 ticket has lost its asset" : `${fmt(n)} tickets have lost their asset`, "The free scan shows how many of them can be linked again. Leave your email to get it first.", 1) });
-$("k").addEventListener("click", () => { $("n").value = ""; marks(0); show("Do it when you're back in Jira", "Leave your email and I'll send you the search, then the free scan when it's ready.", 1); $("e").focus() });
+$("k").addEventListener("click", () => { $("n").value = ""; marks(0); show("Do it when you're back in Jira", "Leave your email and I'll send you the search and the install link for the free scan.", 1); $("e").focus() });
 document.querySelectorAll("form.sign").forEach(F => F.addEventListener("submit", async ev => {
   ev.preventDefault(); const e = F.querySelector("[type=email]"), out = F.querySelector(".said"); out.hidden = false;
   if (!e.checkValidity()) { out.textContent = "Enter a full email address, like you@company.com."; e.focus(); return }
   const d = new FormData(F); d.set("field", $("f").value.trim()); d.set("tickets", $("n").value); out.textContent = "Sending";
-  try { const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(d) }); const j = await r.json(); if (!j.ok) throw 0; F.querySelector(".f").hidden = true; out.textContent = "You're on the list. The scan will come to " + e.value + "." }
+  try { const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(d) }); const j = await r.json(); if (!j.ok) throw 0; F.querySelector(".f").hidden = true; out.textContent = "Thank you. I'll send the install link to " + e.value + "." }
   catch { out.textContent = "Your email wasn't saved. Try again, or write to hello@jamalbadran.com." }
 }));
 </script>
