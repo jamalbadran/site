@@ -44,7 +44,7 @@ a{color:inherit;text-underline-offset:4px}button,input{font:inherit;color:inheri
 .bg{position:absolute;inset:0}.bg picture{position:absolute;inset:0}.bg img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
 .bg picture+picture{animation:come .7s both}@keyframes come{from{opacity:0}}
 .top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:24px;padding-bottom:12px}
-.top b{font:400 25px/1.1 Marcellus,serif}.top a{font-weight:600;font-size:17px;line-height:1.2;padding:12px 16px;border-radius:10px;background:rgba(255,255,255,.82);text-decoration:none}.top a:hover{background:#fff}
+.top b{font:400 25px/1.1 Marcellus,serif}.top a{font-weight:600;font-size:17px;line-height:1.2;padding:12px 16px;border-radius:10px;background:rgba(255,255,255,.82);text-decoration:none}.top a:hover{background:#fff}.top .jv{margin-left:auto}@media (max-width:700px){.top .jv{display:none}}
 .lay{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 372px;grid-template-areas:"head card" "pick card";grid-template-rows:auto 1fr;column-gap:64px;padding-top:min(5.5vh,56px);padding-bottom:76px;min-height:min(710px,88vh)}
 .head{grid-area:head;max-width:590px}.pick{grid-area:pick;max-width:540px}
 h1{font-size:clamp(46px,5.35vw,77px);line-height:1.02;letter-spacing:-.012em}
@@ -155,7 +155,7 @@ footer{background:var(--k);color:#fff;transition:background-color .5s}footer .w{
 <body data-k="w">
 <section class="hero">
   <div class="bg" id="day" aria-hidden="true"><picture><source media="(max-width:820px)" srcset="img/w-day-m.webp"><img src="img/w-day.webp" alt="" fetchpriority="high"></picture></div>
-  <header class="w top"><b>Jamal Badran</b><a href="#cost">What it costs</a></header>
+  <header class="w top"><b>Jamal Badran</b><a class="jv" href="/assets/">AssetsVault for Jira</a><a href="#cost">What it costs</a></header>
   <main class="w lay">
     <div class="head">
       <h1>Let customers see your price</h1>

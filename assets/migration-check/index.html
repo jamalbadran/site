@@ -6,6 +6,7 @@
 <title>Jira Assets links after a migration: check and report | AssetsVault</title>
 <meta name="description" content="A moved Jira ticket says &quot;There was a problem loading the Assets objects&quot;? It lost its asset. Count them all with two searches and get a one-page report. Free.">
 <link rel="canonical" href="https://jamalbadran.com/assets/migration-check/">
+<link rel="alternate" hreflang="en" href="https://jamalbadran.com/assets/migration-check/"><link rel="alternate" hreflang="fr" href="https://jamalbadran.com/assets/migration-check/fr/"><link rel="alternate" hreflang="x-default" href="https://jamalbadran.com/assets/migration-check/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://jamalbadran.com/assets/migration-check/"><meta property="og:title" content="Did every ticket keep its asset after the move?"><meta property="og:description" content="Two Jira searches count the tickets that lost their asset in a migration. You get a one-page report with your logo. Free."><meta property="og:image" content="https://jamalbadran.com/assets/migration-check/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06281d">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBc3NldHNWYXVsdCBBcHAgSWNvbiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImF2LWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMDY2NDQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDA4NzVBIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEwOCIgZmlsbD0idXJsKCNhdi1iZykiLz4KICA8IS0tIFNoaWVsZCBWYXVsdCAtLT4KICA8cGF0aCBkPSJNMjU2IDg0IEwzOTQgMTM2IFYyNTQgQzM5NCAzNDIgMzMyIDQwNiAyNTYgNDM0IEMxODAgNDA2IDExOCAzNDIgMTE4IDI1NCBWMTM2IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPCEtLSBDb25uZWN0ZWQgQ01EQiBHcmFwaCBOb2RlcyAtLT4KICA8bGluZSB4MT0iMjU2IiB5MT0iMTg0IiB4Mj0iMTkwIiB5Mj0iMjkyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIyNTYiIHkxPSIxODQiIHgyPSIzMjIiIHkyPSIyOTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjE5MCIgeTE9IjI5MiIgeDI9IjMyMiIgeTI9IjI5MiIgc3Ryb2tlPSIjQUJGNUQxIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjI4IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMjkyIiByPSIyNCIgZmlsbD0iI0FCRjVEMSIvPgogIDxjaXJjbGUgY3g9IjMyMiIgY3k9IjI5MiIgcj0iMjQiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjEwIiBmaWxsPSIjMDA2NjQ0Ii8+Cjwvc3ZnPgo=">
@@ -17,7 +18,7 @@
 body{margin:0;background:var(--night);color:#fff;font:400 18px/1.55 Schibsted,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4,p,ul,ol,dl,dd,table,fieldset{margin:0;padding:0;border:0}ul,ol{list-style:none}
 h1,h2,h3{font-weight:620;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
-a{color:inherit;text-underline-offset:4px}button,input,textarea{font:inherit;color:inherit}
+a{color:inherit;text-underline-offset:4px}button,input,textarea,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 [hidden]{display:none!important}
 .w{max-width:1280px;margin:0 auto;padding:0 40px}
@@ -32,6 +33,7 @@ a{color:inherit;text-underline-offset:4px}button,input,textarea{font:inherit;col
 nav{grid-column:1/-1;display:flex;align-items:center;gap:34px;padding:24px 0;color:#fff}
 .brand{display:flex;align-items:center;gap:12px;font-weight:660;font-size:21px;letter-spacing:-.012em;margin-right:auto;text-decoration:none}.brand svg{width:38px;height:38px;display:block}
 nav a:not(.btn):not(.brand){text-decoration:none;font-weight:540;font-size:17px;color:#d6eee2}nav a:not(.btn):not(.brand):hover{color:#fff;text-decoration:underline}nav .btn{min-height:46px;padding:8px 20px;font-size:17px;white-space:nowrap}
+.lg{display:flex;gap:18px}
 .copy{grid-column:1;position:relative;color:#fff;padding:64px 0 72px}
 .copy::before{content:"";position:absolute;z-index:-1;inset:-400px -100vw -150px;background:radial-gradient(900px 620px at 62% 62%,#12684a 0,rgba(18,104,74,0) 70%),linear-gradient(180deg,#06281d,#0a4530)}
 h1{font-size:clamp(42px,4.7vw,64px);line-height:1.01;letter-spacing:-.036em}
@@ -46,10 +48,11 @@ h1{font-size:clamp(42px,4.7vw,64px);line-height:1.01;letter-spacing:-.036em}
 .steps h3{font-size:20px;letter-spacing:-.014em;line-height:1.35}
 label,.lab{display:block;font-weight:620;line-height:1.4}.hint{color:#466257;font-size:16.5px;line-height:1.45;margin-top:2px}.lab small,label small{font-weight:400;font-size:16px;color:#466257}
 .in{width:100%;min-height:50px;margin-top:8px;padding:10px 15px;border:1.5px solid #7f9e91;border-radius:10px;background:#fff;color:var(--ink)}.in::placeholder{color:#5f776c}textarea.in{min-height:116px;line-height:1.45;resize:vertical}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px;margin-top:20px}.gap{margin-top:20px}
+select.in{appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23064a31' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center/13px;cursor:pointer}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px;margin-top:20px}.end{align-items:end}.nb{white-space:nowrap}.gap{margin-top:20px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}.tabs button{min-height:44px;max-width:100%;padding:6px 16px;border:1.5px solid #7f9e91;border-radius:22px;background:#fff;font-weight:600;font-size:16px;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .q{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:9px;padding:13px 13px 13px 17px;border-radius:10px;background:var(--night);color:#d8f6e7}
-.q code{max-height:132px;overflow:auto;font:14.5px/1.55 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}.q button{min-width:88px;min-height:44px;border:0;border-radius:8px;background:var(--mint);color:var(--ink);font-weight:660;cursor:pointer}.q button:hover{background:#d2fbe6}.q :focus-visible{outline-color:#fff}
+.q code{max-height:132px;overflow:auto;font:14.5px/1.55 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}.q button{min-width:88px;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:var(--mint);color:var(--ink);font-weight:660;cursor:pointer}.q button:hover{background:#d2fbe6}.q :focus-visible{outline-color:#fff}
 .nums{display:grid;gap:12px;margin-top:16px}.nums label{display:grid;grid-template-columns:minmax(0,1fr) 148px;align-items:center;gap:16px}.nums .in{margin:0;text-align:right}
 .warn{margin-top:14px;padding:12px 16px;border-radius:10px;background:#fff0d6;color:#5b3300;font-size:16.5px;line-height:1.45}
 .pick{display:flex;align-items:center;gap:12px;margin-top:8px}.pick input[type=color]{width:64px;height:50px;padding:5px;border:1.5px solid #7f9e91;border-radius:10px;background:#fff;cursor:pointer}
@@ -90,9 +93,9 @@ h2{font-size:clamp(34px,4vw,54px)}
 .last{padding:120px 0;background:radial-gradient(900px 520px at 50% 120%,#17805b 0,rgba(23,128,91,0) 70%),#06281d;text-align:center}.last .in2{max-width:740px;margin:0 auto}.last p{margin-top:18px;font-size:20px;color:#cfe8dc}
 form{position:relative;max-width:560px;margin:34px auto 0;text-align:left}form .f{display:flex;gap:6px;padding:5px;border-radius:32px;background:#fff}form .f:focus-within{outline:3px solid var(--mint);outline-offset:3px}form input[type=email]{flex:1;min-width:0;min-height:50px;padding:8px 18px;border:0;background:none;color:var(--ink);outline:0}form input::placeholder{color:#5f776c}form .btn{min-height:50px;background:var(--green);color:#fff}form .btn:hover{background:#00804f}form .btn:focus-visible{outline-color:var(--ink);outline-offset:-5px}
 .hp{position:absolute;left:-9999px}.last .said{margin-top:14px;font-weight:600;font-size:18px;color:var(--mint);text-align:center}.last .promise{font-size:16px;color:var(--mist);margin-top:14px}
-footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px;font-size:16px}footer .brand{color:#fff;margin:0}footer p{max-width:36em}
+footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px;font-size:16px}footer .brand{color:#fff;margin:0}footer p{max-width:36em}footer .lgs{display:flex;flex-wrap:wrap;gap:4px 22px}.lgs a{padding:8px 0}.lgs [aria-current]{color:#fff;text-decoration:none}
 
-@media (max-width:1180px){.bench>.w{grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:36px}.make{padding:36px 30px 40px}.sheet{padding:24px 30px}.res{font-size:30px}h1{font-size:44px}.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1180px){.lg{display:none}.bench>.w{grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:36px}.make{padding:36px 30px 40px}.sheet{padding:24px 30px}.res{font-size:30px}h1{font-size:44px}.two{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:980px){.seen{grid-template-columns:minmax(0,1fr);gap:40px}.bench>.w{grid-template-columns:minmax(0,1fr)}.copy{padding:44px 0 34px}.copy::before{bottom:-280px}.paper{grid-column:1;grid-row:auto;position:static;padding:0;margin-bottom:44px;max-width:600px}nav a:not(.btn):not(.brand){display:none}}
 @media (max-width:760px){body{font-size:17px}.w{padding:0 20px}nav{padding:16px 0;gap:12px}.brand{font-size:19px;gap:10px}h1{font-size:40px}.copy p{font-size:19px;margin-top:18px}.go .btn{width:100%}
  .sheet{padding:20px 22px 22px}.res{font-size:29px}
@@ -111,10 +114,10 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
 </head>
 <body>
 <header class="bench"><div class="w">
- <nav aria-label="Main"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="mc-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#mc-a)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><a href="#how">How links get lost</a><a href="#faq">Limits and questions</a><a class="btn" href="#make">Make a report</a></nav>
+ <nav aria-label="Main"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="mc-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#mc-a)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><a href="#how">How links get lost</a><a href="#faq">Limits and questions</a><span class="lg"><a href="/assets/migration-check/fr/" hreflang="fr" lang="fr">Français</a></span><a class="btn" href="#make">Make a report</a></nav>
  <div class="copy">
   <h1>Did every ticket keep its asset after the move?</h1>
-  <p>A Jira migration can finish without an error and still leave tickets that no longer say which asset they were about. Two searches count them, and you get a one-page report with your logo. Better that you find them before your client does.</p>
+  <p>A Jira migration can finish without an error and still leave tickets that no longer say which asset they were about. Two searches count them, and you get a one-page report with your logo, in your client's language. Better that you find them before your client does.</p>
   <div class="go"><a class="btn" href="#make">Make a report</a><a href="#how">How links get lost</a></div>
  </div>
  <div class="paper" id="paper">
@@ -128,7 +131,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
     <h3>Set up the two searches</h3>
     <div class="tabs" id="tabs" role="group" aria-label="Assets fields in this report" hidden></div>
     <label class="gap" for="f">Name of the Assets field</label><p class="hint">Spelled the way it appears on a ticket.</p><input class="in" type="text" id="f" placeholder="Affected hardware" autocomplete="off" spellcheck="false">
-    <div class="two">
+    <div class="two end">
      <div><label for="d">Date of the move <small>(optional)</small></label><input class="in" type="date" id="d"></div>
      <div><label for="p">Projects <small>(optional)</small></label><input class="in" type="text" id="p" placeholder="ITS, HR" autocomplete="off" spellcheck="false"></div>
     </div>
@@ -157,6 +160,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
      <div><label for="lo">Logo <small>(optional)</small></label><div class="pick"><input type="file" id="lo" accept="image/png,image/jpeg,image/svg+xml,image/webp"></div></div>
      <div><label for="col">Colour</label><div class="pick"><input type="color" id="col" value="#0b4a34"></div></div>
     </div>
+    <label class="gap" for="la">Language of the report</label><select class="in" id="la" autocomplete="off"></select>
     <label class="gap" for="ti">Title</label><input class="in" type="text" id="ti" value="Assets links after the move to Jira Cloud">
     <label class="gap" for="nx">What you suggest next</label><textarea class="in" id="nx" rows="4"></textarea>
     <label class="gap" for="ct">Your contact line <small>(optional)</small></label><input class="in" type="text" id="ct" autocomplete="off" placeholder="Name, email or phone">
@@ -210,6 +214,7 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
   <div><dt>Does it work for a move from Data Center?</dt><dd>Search 1 is ordinary JQL, so it runs on the old site too. Search 2 is for Jira Cloud only. I've tested both on a Cloud site that was copied from another one, not on a Data Center move yet. If your numbers look odd, send them to me and I'll look into it.</dd></div>
   <div><dt>Do I need to be a Jira admin?</dt><dd>Not for the two searches. Any account works if it can see all the tickets and all the assets.</dd></div>
   <div><dt>Can the links be put back?</dt><dd>Yes, by hand, or with an automation rule if you kept the old asset keys. Atlassian <a href="https://support.atlassian.com/jira/kb/workarounds-to-automatically-link-the-asset-object-to-jira-issues/" rel="noopener">describes how</a>. I'm building a step that does it from the scan. It will be paid, and you'll see the price first.</dd></div>
+  <div><dt>Which languages can the report be in?</dt><dd>English, German, French, Spanish, Portuguese, Italian and Dutch. If a sentence sounds off in your language, tell me and I'll change it.</dd></div>
   <div><dt>What does it cost?</dt><dd>The report is free, for as many clients as you like, and any repair work it turns up is yours.</dd></div>
   <div><dt>Who made this?</dt><dd>Jamal Badran, an independent developer. Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and you'll get an answer from me.</dd></div>
  </dl>
@@ -222,12 +227,12 @@ footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-b
  <p class="promise">You'll only hear from me about this tool. Reply "stop" and I'll delete your address.</p>
 </div></div></section>
 </main>
-<footer><div class="w"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="mc-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#mc-b)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><p>AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian. <a href="/assets/privacy/">Privacy</a></p></div></footer>
+<footer><div class="w"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="mc-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#mc-b)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><p class="lgs"><a href="/assets/migration-check/" lang="en" aria-current="page">English</a><a href="/assets/migration-check/fr/" hreflang="fr" lang="fr">Français</a></p><p>AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian. <a href="/assets/privacy/">Privacy</a></p></div></footer>
 <div id="print"></div>
 
 <script>
 const ENDPOINT = "https://script.google.com/macros/s/AKfycbzP5AhnAVfrNn12XD1T1laJeMgO8rWZfNqHBPfe9c6JskoXX_5tmq4MH16lGr0nGdA/exec"; // Google Apps Script, see form.gs
-const $ = id => document.getElementById(id), fmt = n => n.toLocaleString("en-US");
+const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const val = id => $(id).value.trim();
 
@@ -257,38 +262,119 @@ const check = x => {
     why: o !== null && o < n ? "The new site has more of these tickets than the old one. Enter the date of the move above and run search 1 again on both, so newer tickets are left out." : !n && o ? "Search 1 found nothing on the new site. If the Filter button in Jira is red, the field has another name there, or it wasn't moved." : o !== null && !val("d") ? "Enter the date of the move above and run search 1 again on both sites. Without it, newer tickets on the new site can hide some of the losses." : "" };
 };
 
+/* the report, in the client's language */
+const HOME = "en"; // the language of this page
+const R = {
+en: { n: "English", loc: "en-US", day: "en-GB", title: "Assets links after the move to Jira Cloud", field: "Affected hardware", co: "Northfield Consulting", cl: "Example Ltd", sample: "Sample", pdf: "Assets link report", lead: "How it was counted: ", lt: "under 0.1%", gt: "over 99.9%", nc: "not counted",
+  forX: x => `For ${x}`, alt: (x, y) => `${x} still linked, ${y} lost`, line: (n, a, b) => `${n}: ${a} of ${b} lost`,
+  h1: (l, t, a, b) => `${a} of ${b} ${t === 1 ? "ticket" : "tickets"} lost ${l === 1 ? "its" : "their"} asset`, h0: (t, b) => t === 1 ? "The one ticket still shows its asset" : `All ${b} tickets still show an asset`,
+  m1: (l, t, a, b) => `${a} of ${b} asset links ${l === 1 ? "is" : "are"} gone`, m0: (t, b) => `All ${b} asset links are still there`,
+  k: ["Still linked to an asset", "Link points to nothing", "Arrived with an empty field"], th: ["Assets field", "Had an asset", "Lost", "Share"], s: ["What this means", "What we suggest"],
+  mean: ["Each of these tickets used to say which asset it was about. Now the field is empty or shows a red error icon. Reports per asset leave these tickets out, and the history of each asset has a gap.", "Every ticket that had an asset still shows one. Nothing needs repair in the fields that were checked."],
+  next: ["Find out what each ticket was linked to, match it with the asset on the new site, and set the link again. We'd start with the open tickets and with anything an audit will ask for.", "Open a few tickets by hand, compare them with the old site, and sign off this part of the move."],
+  how: f => f ? `Counted in Jira for the field "${f}".` : "Counted in Jira for each field.", two: "Search 1 finds the tickets with the field filled, search 2 those whose link points to nothing.",
+  only: d => `Only tickets created before ${d} are counted.`, proj: p => `Projects: ${p}.`,
+  miss: ["No date was set, so newer tickets on the new site can hide some of the losses.", "For some fields the old site wasn't counted, so tickets that arrived with an empty field are missing from their numbers.", "The old site wasn't counted, so tickets that arrived with an empty field are missing from these numbers."],
+  wrong: "Links to the wrong asset can't be counted this way.", credit: "Counted with AssetsVault, jamalbadran.com/assets" },
+de: { n: "Deutsch", loc: "de-DE", day: "de-DE", title: "Assets-Verknüpfungen nach dem Umzug zu Jira Cloud", field: "Betroffene Hardware", co: "Nordfeld Consulting", cl: "Beispiel GmbH", sample: "Muster", pdf: "Bericht Assets-Verknüpfungen", lead: "So wurde gezählt: ", lt: "unter 0,1 %", gt: "über 99,9 %", nc: "nicht gezählt",
+  forX: x => `Für ${x}`, alt: (x, y) => `${x} noch verknüpft, ${y} verloren`, line: (n, a, b) => `${n}: ${a} von ${b} verloren`,
+  h1: (l, t, a, b) => t === 1 ? "Das einzige Ticket hat sein Asset verloren" : l === 1 ? `1 von ${b} Tickets hat sein Asset verloren` : `${a} von ${b} Tickets haben ihr Asset verloren`, h0: (t, b) => t === 1 ? "Das einzige Ticket zeigt noch sein Asset" : `Alle ${b} Tickets zeigen noch ein Asset`,
+  m1: (l, t, a, b) => l === 1 ? `1 von ${b} Asset-Verknüpfungen fehlt` : `${a} von ${b} Asset-Verknüpfungen fehlen`, m0: (t, b) => `Alle ${b} Asset-Verknüpfungen sind noch da`,
+  k: ["Noch mit einem Asset verknüpft", "Verknüpfung führt ins Leere", "Mit leerem Feld angekommen"], th: ["Assets-Feld", "Mit Asset", "Verloren", "Anteil"], s: ["Was das bedeutet", "Was wir empfehlen"],
+  mean: ["In jedem dieser Tickets stand früher, um welches Asset es ging. Jetzt ist das Feld leer oder zeigt ein rotes Fehlersymbol. In Auswertungen pro Asset fehlen diese Tickets, und die Historie jedes Assets hat eine Lücke.", "Jedes Ticket, das ein Asset hatte, zeigt weiterhin eines. In den geprüften Feldern muss nichts repariert werden."],
+  next: ["Herausfinden, womit jedes Ticket verknüpft war, das passende Asset auf der neuen Site suchen und die Verknüpfung neu setzen. Wir würden mit den offenen Tickets beginnen und mit allem, wonach ein Audit fragt.", "Ein paar Tickets von Hand öffnen, mit der alten Site vergleichen und diesen Teil des Umzugs abnehmen."],
+  how: f => f ? `Gezählt in Jira für das Feld „${f}“.` : "Gezählt in Jira für jedes Feld.", two: "Suche 1 findet die Tickets mit ausgefülltem Feld, Suche 2 die, deren Verknüpfung ins Leere führt.",
+  only: d => `Gezählt sind nur Tickets, die vor dem ${d} erstellt wurden.`, proj: p => `Projekte: ${p}.`,
+  miss: ["Ohne Datum können neuere Tickets auf der neuen Site einen Teil der Verluste verdecken.", "Bei einigen Feldern wurde die alte Site nicht gezählt. In deren Zahlen fehlen die Tickets, die mit leerem Feld angekommen sind.", "Die alte Site wurde nicht gezählt. Tickets, die mit leerem Feld angekommen sind, fehlen deshalb in diesen Zahlen."],
+  wrong: "Verknüpfungen mit dem falschen Asset lassen sich so nicht zählen.", credit: "Gezählt mit AssetsVault, jamalbadran.com/assets" },
+fr: { n: "Français", loc: "fr-FR", day: "fr-FR", title: "Les liens Assets après le passage à Jira Cloud", field: "Matériel concerné", co: "Champnord Conseil", cl: "Exemple SA", sample: "Exemple", pdf: "Rapport sur les liens Assets", lead: "Méthode de comptage : ", lt: "moins de 0,1 %", gt: "plus de 99,9 %", nc: "non comptés",
+  forX: x => `Pour ${x}`, alt: (x, y) => `${x} toujours liés, ${y} perdus`, line: (n, a, b) => `${n} : ${a} sur ${b} sans actif`,
+  h1: (l, t, a, b) => t === 1 ? "Le seul ticket a perdu son actif" : l === 1 ? `1 ticket sur ${b} a perdu son actif` : `${a} tickets sur ${b} ont perdu leur actif`, h0: (t, b) => t === 1 ? "Le seul ticket affiche toujours son actif" : `Les ${b} tickets affichent toujours un actif`,
+  m1: (l, t, a, b) => l === 1 ? `1 lien vers un actif sur ${b} a disparu` : `${a} liens vers des actifs sur ${b} ont disparu`, m0: (t, b) => `Les ${b} liens vers des actifs sont toujours là`,
+  k: ["Toujours liés à un actif", "Lien qui ne pointe vers rien", "Arrivés avec un champ vide"], th: ["Champ Assets", "Avec un actif", "Perdus", "Part"], s: ["Ce que cela signifie", "Ce que nous conseillons"],
+  mean: ["Chacun de ces tickets indiquait quel actif il concernait. Aujourd’hui, le champ est vide ou affiche une icône d’erreur rouge. Les rapports par actif ne comptent plus ces tickets, et l’historique de chaque actif a un trou.", "Chaque ticket qui avait un actif en affiche toujours un. Il n’y a rien à réparer dans les champs vérifiés."],
+  next: ["Retrouver l’actif auquel chaque ticket était lié, le faire correspondre à celui du nouveau site et rétablir le lien. Nous commencerions par les tickets ouverts et par tout ce qu’un audit demandera.", "Ouvrir quelques tickets à la main, les comparer avec l’ancien site, puis valider cette partie de la migration."],
+  how: f => f ? `Comptage dans Jira pour le champ « ${f} ».` : "Comptage dans Jira pour chaque champ.", two: "La recherche 1 trouve les tickets dont le champ est rempli, la recherche 2 ceux dont le lien ne pointe vers rien.",
+  only: d => `Seuls les tickets créés avant le ${d.replace(/^1 /, "1er ")} sont comptés.`, proj: p => `Projets : ${p}.`,
+  miss: ["Sans date, des tickets plus récents sur le nouveau site peuvent masquer une partie des pertes.", "Pour certains champs, l’ancien site n’a pas été compté. Il manque dans leurs chiffres les tickets arrivés avec un champ vide.", "L’ancien site n’a pas été compté. Il manque donc dans ces chiffres les tickets arrivés avec un champ vide."],
+  wrong: "Les liens vers un mauvais actif ne peuvent pas être comptés de cette façon.", credit: "Compté avec AssetsVault, jamalbadran.com/assets" },
+es: { n: "Español", loc: "es-ES", day: "es-ES", title: "Vínculos de Assets tras el paso a Jira Cloud", field: "Hardware afectado", co: "Camponorte Consultores", cl: "Ejemplo S. A.", sample: "Ejemplo", pdf: "Informe de vínculos de Assets", lead: "Cómo se hizo el recuento: ", lt: "menos del 0,1 %", gt: "más del 99,9 %", nc: "sin contar",
+  forX: x => `Para ${x}`, alt: (x, y) => `${x} siguen vinculados, ${y} perdidos`, line: (n, a, b) => `${n}: ${a} de ${b} sin activo`,
+  h1: (l, t, a, b) => t === 1 ? "El único ticket perdió su activo" : l === 1 ? `1 de ${b} tickets perdió su activo` : `${a} de ${b} tickets perdieron su activo`, h0: (t, b) => t === 1 ? "El único ticket sigue mostrando su activo" : `Los ${b} tickets siguen mostrando un activo`,
+  m1: (l, t, a, b) => l === 1 ? `Falta 1 de ${b} vínculos con activos` : `Faltan ${a} de ${b} vínculos con activos`, m0: (t, b) => `Los ${b} vínculos con activos siguen ahí`,
+  k: ["Siguen vinculados a un activo", "El vínculo no lleva a nada", "Llegaron con el campo vacío"], th: ["Campo de Assets", "Con activo", "Perdidos", "Porcentaje"], s: ["Qué significa", "Qué recomendamos"],
+  mean: ["Cada uno de estos tickets indicaba a qué activo se refería. Ahora el campo está vacío o muestra un icono de error rojo. Los informes por activo no incluyen estos tickets, y el historial de cada activo tiene un hueco.", "Todos los tickets que tenían un activo siguen mostrando uno. No hay nada que reparar en los campos revisados."],
+  next: ["Averiguar a qué activo estaba vinculado cada ticket, buscar el que le corresponde en el sitio nuevo y volver a crear el vínculo. Empezaríamos por los tickets abiertos y por todo lo que pueda pedir una auditoría.", "Abrir unos cuantos tickets a mano, compararlos con el sitio antiguo y dar por buena esta parte de la migración."],
+  how: f => f ? `Recuento en Jira del campo «${f}».` : "Recuento en Jira de cada campo.", two: "La búsqueda 1 encuentra los tickets con el campo rellenado; la búsqueda 2, los que tienen un vínculo que no lleva a nada.",
+  only: d => `Solo se cuentan los tickets creados antes del ${d}.`, proj: p => `Proyectos: ${p}.`,
+  miss: ["Sin una fecha, los tickets más recientes del sitio nuevo pueden ocultar parte de las pérdidas.", "En algunos campos no se contó el sitio antiguo, así que en sus cifras faltan los tickets que llegaron con el campo vacío.", "No se contó el sitio antiguo, así que en estas cifras faltan los tickets que llegaron con el campo vacío."],
+  wrong: "Los vínculos con un activo equivocado no se pueden contar de esta manera.", credit: "Recuento hecho con AssetsVault, jamalbadran.com/assets" },
+pt: { n: "Português", loc: "pt-BR", day: "pt-BR", title: "Vínculos do Assets após a mudança para o Jira Cloud", field: "Hardware afetado", co: "Camponorte Consultoria", cl: "Exemplo Ltda.", sample: "Exemplo", pdf: "Relatório de vínculos do Assets", lead: "Como foi feita a contagem: ", lt: "menos de 0,1%", gt: "mais de 99,9%", nc: "não contados",
+  forX: x => `Para ${x}`, alt: (x, y) => `${x} ainda vinculados, ${y} perdidos`, line: (n, a, b) => `${n}: ${a} de ${b} sem ativo`,
+  h1: (l, t, a, b) => t === 1 ? "O único ticket perdeu o seu ativo" : l === 1 ? `1 de ${b} tickets perdeu o seu ativo` : `${a} de ${b} tickets perderam o seu ativo`, h0: (t, b) => t === 1 ? "O único ticket ainda mostra o seu ativo" : `Todos os ${b} tickets ainda mostram um ativo`,
+  m1: (l, t, a, b) => l === 1 ? `Falta 1 de ${b} vínculos com ativos` : `Faltam ${a} de ${b} vínculos com ativos`, m0: (t, b) => `Todos os ${b} vínculos com ativos ainda existem`,
+  k: ["Ainda vinculados a um ativo", "O vínculo não leva a nada", "Chegaram com o campo vazio"], th: ["Campo do Assets", "Com ativo", "Perdidos", "Percentual"], s: ["O que isso significa", "O que recomendamos"],
+  mean: ["Cada um destes tickets dizia a qual ativo se referia. Agora o campo está vazio ou mostra um ícone de erro vermelho. Os relatórios por ativo deixam estes tickets de fora, e o histórico de cada ativo fica com uma lacuna.", "Todos os tickets que tinham um ativo continuam mostrando um. Não há nada a corrigir nos campos verificados."],
+  next: ["Descobrir a qual ativo cada ticket estava vinculado, encontrar o correspondente no novo site e refazer o vínculo. Começaríamos pelos tickets abertos e por tudo o que uma auditoria vai pedir.", "Abrir alguns tickets manualmente, compará-los com o site antigo e aprovar esta parte da migração."],
+  how: f => f ? `Contagem feita no Jira para o campo “${f}”.` : "Contagem feita no Jira para cada campo.", two: "A busca 1 encontra os tickets com o campo preenchido; a busca 2, os que têm um vínculo que não leva a nada.",
+  only: d => `Só entram na contagem os tickets criados antes de ${d.replace(/^1 /, "1º ")}.`, proj: p => `Projetos: ${p}.`,
+  miss: ["Sem uma data, tickets mais recentes no novo site podem esconder parte das perdas.", "Em alguns campos o site antigo não foi contado, por isso faltam nos números deles os tickets que chegaram com o campo vazio.", "O site antigo não foi contado, por isso faltam nestes números os tickets que chegaram com o campo vazio."],
+  wrong: "Vínculos com o ativo errado não podem ser contados desta forma.", credit: "Contagem feita com o AssetsVault, jamalbadran.com/assets" },
+it: { n: "Italiano", loc: "it-IT", day: "it-IT", title: "Collegamenti Assets dopo il passaggio a Jira Cloud", field: "Hardware interessato", co: "Camponord Consulting", cl: "Esempio S.r.l.", sample: "Esempio", pdf: "Report sui collegamenti Assets", lead: "Come è stato fatto il conteggio: ", lt: "meno dello 0,1%", gt: "oltre il 99,9%", nc: "non contati",
+  forX: x => `Per ${x}`, alt: (x, y) => `${x} ancora collegati, ${y} persi`, line: (n, a, b) => `${n}: ${a} su ${b} senza asset`,
+  h1: (l, t, a, b) => t === 1 ? "L’unico ticket ha perso il suo asset" : l === 1 ? `1 ticket su ${b} ha perso il suo asset` : `${a} ticket su ${b} hanno perso il loro asset`, h0: (t, b) => t === 1 ? "L’unico ticket mostra ancora il suo asset" : `Tutti i ${b} ticket mostrano ancora un asset`,
+  m1: (l, t, a, b) => l === 1 ? `Manca 1 collegamento agli asset su ${b}` : `Mancano ${a} collegamenti agli asset su ${b}`, m0: (t, b) => `Tutti i ${b} collegamenti agli asset ci sono ancora`,
+  k: ["Ancora collegati a un asset", "Il collegamento non porta a nulla", "Arrivati con il campo vuoto"], th: ["Campo Assets", "Con asset", "Persi", "Quota"], s: ["Che cosa significa", "Che cosa consigliamo"],
+  mean: ["Ognuno di questi ticket indicava a quale asset si riferiva. Ora il campo è vuoto o mostra un’icona di errore rossa. I report per asset non comprendono questi ticket e la cronologia di ogni asset ha un vuoto.", "Ogni ticket che aveva un asset ne mostra ancora uno. Nei campi controllati non c’è nulla da riparare."],
+  next: ["Scoprire a quale asset era collegato ogni ticket, trovare quello corrispondente nel nuovo sito e ricreare il collegamento. Inizieremmo dai ticket aperti e da tutto ciò che verrà chiesto in un audit.", "Aprire alcuni ticket a mano, confrontarli con il vecchio sito e approvare questa parte della migrazione."],
+  how: f => f ? `Conteggio in Jira per il campo «${f}».` : "Conteggio in Jira per ogni campo.", two: "La ricerca 1 trova i ticket con il campo compilato, la ricerca 2 quelli il cui collegamento non porta a nulla.",
+  only: d => `Sono contati solo i ticket creati prima ${/^(8|11) /.test(d) ? "dell’" : "del "}${d.replace(/^1 /, "1º ")}.`, proj: p => `Progetti: ${p}.`,
+  miss: ["Senza una data, i ticket più recenti nel nuovo sito possono nascondere parte delle perdite.", "Per alcuni campi il vecchio sito non è stato contato, quindi nei loro numeri mancano i ticket arrivati con il campo vuoto.", "Il vecchio sito non è stato contato, quindi in questi numeri mancano i ticket arrivati con il campo vuoto."],
+  wrong: "I collegamenti all’asset sbagliato non si possono contare in questo modo.", credit: "Conteggio fatto con AssetsVault, jamalbadran.com/assets" },
+nl: { n: "Nederlands", loc: "nl-NL", day: "nl-NL", title: "Assets-koppelingen na de overstap naar Jira Cloud", field: "Betrokken hardware", co: "Noordveld Consulting", cl: "Voorbeeld B.V.", sample: "Voorbeeld", pdf: "Rapport Assets-koppelingen", lead: "Zo is er geteld: ", lt: "minder dan 0,1%", gt: "meer dan 99,9%", nc: "niet geteld",
+  forX: x => `Voor ${x}`, alt: (x, y) => `${x} nog gekoppeld, ${y} kwijt`, line: (n, a, b) => `${n}: ${a} van ${b} kwijt`,
+  h1: (l, t, a, b) => t === 1 ? "Het enige ticket is zijn asset kwijt" : l === 1 ? `1 van de ${b} tickets is zijn asset kwijt` : `${a} van de ${b} tickets zijn hun asset kwijt`, h0: (t, b) => t === 1 ? "Het enige ticket toont nog zijn asset" : `Alle ${b} tickets tonen nog een asset`,
+  m1: (l, t, a, b) => l === 1 ? `1 van de ${b} assetkoppelingen is weg` : `${a} van de ${b} assetkoppelingen zijn weg`, m0: (t, b) => `Alle ${b} assetkoppelingen zijn er nog`,
+  k: ["Nog gekoppeld aan een asset", "Koppeling wijst nergens naar", "Aangekomen met een leeg veld"], th: ["Assets-veld", "Met asset", "Kwijt", "Aandeel"], s: ["Wat dit betekent", "Wat wij adviseren"],
+  mean: ["In elk van deze tickets stond om welke asset het ging. Nu is het veld leeg of staat er een rood foutpictogram. Rapporten per asset laten deze tickets weg en de geschiedenis van elke asset heeft een gat.", "Elk ticket dat een asset had, toont er nog steeds een. In de gecontroleerde velden hoeft niets hersteld te worden."],
+  next: ["Uitzoeken aan welke asset elk ticket gekoppeld was, de bijbehorende asset op de nieuwe site zoeken en de koppeling opnieuw leggen. Wij zouden beginnen met de open tickets en met alles waar een audit naar vraagt.", "Een paar tickets met de hand openen, ze vergelijken met de oude site en dit deel van de overstap goedkeuren."],
+  how: f => f ? `Geteld in Jira voor het veld “${f}”.` : "Geteld in Jira voor elk veld.", two: "Zoekopdracht 1 vindt de tickets met een ingevuld veld, zoekopdracht 2 de tickets waarvan de koppeling nergens naar wijst.",
+  only: d => `Alleen tickets die vóór ${d} zijn aangemaakt, zijn geteld.`, proj: p => `Projecten: ${p}.`,
+  miss: ["Zonder datum kunnen nieuwere tickets op de nieuwe site een deel van de verliezen verbergen.", "Voor sommige velden is de oude site niet geteld. In die cijfers ontbreken de tickets die met een leeg veld zijn aangekomen.", "De oude site is niet geteld. In deze cijfers ontbreken daarom de tickets die met een leeg veld zijn aangekomen."],
+  wrong: "Koppelingen met de verkeerde asset zijn zo niet te tellen.", credit: "Geteld met AssetsVault, jamalbadran.com/assets" }
+};
+let lang = HOME, L = R[HOME];
+const fmt = n => n.toLocaleString(L.loc).replace(/\u202f/g, "\u00a0");
+const day = x => x.toLocaleDateString(L.day, { day: "numeric", month: "long", year: "numeric" });
+
 /* the sheet */
-const NEXT = { lost: "Find out what each ticket was linked to, match it with the asset on the new site, and set the link again. We'd start with the open tickets and with anything an audit will ask for.", fine: "Open a few tickets by hand, compare them with the old site, and sign off this part of the move." };
 let nextIsOurs = true, logo = "", state;
-const share = (a, t) => { const p = t ? a / t * 100 : 0; return p === 0 ? "0%" : p < .1 ? "under 0.1%" : p > 99.9 && p < 100 ? "over 99.9%" : (p < 10 ? Math.round(p * 10) / 10 : Math.round(p)) + "%" };
-const list = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a.at(-1);
+const share = (a, t) => { const p = t ? a / t : 0; return p > 0 && p < .001 ? L.lt : p > .999 && p < 1 ? L.gt : new Intl.NumberFormat(L.loc, { style: "percent", maximumFractionDigits: p < .1 || p > .99 ? 1 : 0 }).format(p).replace(/\u202f/g, "\u00a0") };
+const list = a => new Intl.ListFormat(L.day, { type: "conjunction" }).format(a);
 function build() {
-  const own = fields.map(x => ({ name: x.f.trim() || "Affected hardware", c: check(x) })).filter(x => "total" in x.c), sample = !own.length;
-  const rows = sample ? [{ name: fields[at].f.trim() || "Affected hardware", c: { ok: 7890, b: 300, empty: 120, total: 8310, lost: 420, old: true } }] : own;
+  const own = fields.map(x => ({ name: x.f.trim() || L.field, c: check(x) })).filter(x => "total" in x.c), sample = !own.length;
+  const rows = sample ? [{ name: fields[at].f.trim() || L.field, c: { ok: 7890, b: 300, empty: 120, total: 8310, lost: 420, old: true } }] : own;
   const sum = k => rows.reduce((t, r) => t + r.c[k], 0), t = { ok: sum("ok"), b: sum("b"), empty: sum("empty"), total: sum("total"), lost: sum("lost") }, one = rows.length === 1, allOld = rows.every(r => r.c.old), someOld = rows.some(r => r.c.old);
-  const head = one ? (t.lost ? `${fmt(t.lost)} of ${fmt(t.total)} ${t.total === 1 ? "ticket" : "tickets"} lost ${t.lost === 1 ? "its" : "their"} asset` : t.total === 1 ? "The one ticket still shows its asset" : `All ${fmt(t.total)} tickets still show an asset`)
-    : (t.lost ? `${fmt(t.lost)} of ${fmt(t.total)} asset links ${t.lost === 1 ? "is" : "are"} gone` : `All ${fmt(t.total)} asset links are still there`);
-  if (nextIsOurs) $("nx").value = t.lost ? NEXT.lost : NEXT.fine;
-  const means = t.lost ? "Each of these tickets used to say which asset it was about. Now the field is empty or shows a red error icon. Reports per asset leave these tickets out, and the history of each asset has a gap." : "Every ticket that had an asset still shows one. Nothing needs repair in the fields that were checked.";
-  const p = val("p").split(/[,;]/).map(x => x.trim()).filter(Boolean), d = val("d"), day = x => x.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-  const only = (d ? ` Only tickets created before ${day(new Date(d + "T12:00:00"))} are counted.` : "") + (p.length ? ` Projects: ${list(p)}.` : "");
-  const miss = (someOld && !d ? " No date was set, so newer tickets on the new site can hide some of the losses." : "") + (allOld ? "" : someOld ? " For some fields the old site wasn't counted, so tickets that arrived with an empty field are missing from their numbers." : " The old site wasn't counted, so tickets that arrived with an empty field are missing from these numbers.");
-  return { sample, rows, t, one, head, means, only, miss: sample ? "" : miss, next: $("nx").value.trim(), title: val("ti") || "Assets links after the move", co: val("co") || "Northfield Consulting", cl: val("cl") || (sample ? "Example Ltd" : ""), ct: val("ct"), date: day(new Date()), old: someOld };
+  const head = t.lost ? L[one ? "h1" : "m1"](t.lost, t.total, fmt(t.lost), fmt(t.total)) : L[one ? "h0" : "m0"](t.total, fmt(t.total));
+  if (nextIsOurs) $("nx").value = L.next[t.lost ? 0 : 1];
+  const p = val("p").split(/[,;]/).map(x => x.trim()).filter(Boolean), d = val("d");
+  const notes = [d && L.only(day(new Date(d + "T12:00:00"))), p.length && L.proj(list(p)), !sample && someOld && !d && L.miss[0], !sample && !allOld && L.miss[someOld ? 1 : 2]].filter(Boolean);
+  return { sample, rows, t, one, head, notes, means: L.mean[t.lost ? 0 : 1], next: $("nx").value.trim(), title: val("ti") || L.title, co: val("co") || (sample ? L.co : ""), cl: val("cl") || (sample ? L.cl : ""), ct: val("ct"), date: day(new Date()), old: someOld };
 }
 function draw() {
   const s = state = build(), { t } = s, w = n => t.total ? n / t.total * 100 : 0;
-  const seg = (c, n) => n ? `<i class="${c}" style="width:${w(n)}%"></i>` : "", row = (c, l, n) => `<div><dt class="${c}">${l}</dt><dd>${n}</dd></div>`;
-  $("sheet").style.setProperty("--brand", $("col").value); $("sheet").classList.toggle("tight", s.rows.length > 4);
+  const seg = (c, n) => n ? `<i class="${c}" style="width:${w(n)}%"></i>` : "", row = (c, l, n) => `<div><dt class="${c}">${l}</dt><dd>${n}</dd></div>`, jql = search(2, s.one ? s.rows[0].name : "FIELD");
+  $("sheet").lang = lang; $("sheet").style.setProperty("--brand", $("col").value); $("sheet").classList.toggle("tight", s.rows.length > 4);
   $("sheet").innerHTML = `<div class="lh">${logo ? `<img src="${logo}" alt="${esc(s.co)}">` : `<b>${esc(s.co)}</b>`}<time>${s.date}</time></div>
-<div class="hd"><div><h2 class="st">${esc(s.title)}</h2>${s.cl ? `<p class="for">For ${esc(s.cl)}</p>` : ""}</div>${s.sample ? '<span class="stamp">Sample</span>' : ""}</div>
+<div class="hd"><div><h2 class="st">${esc(s.title)}</h2>${s.cl ? `<p class="for">${L.forX(esc(s.cl))}</p>` : ""}</div>${s.sample ? `<span class="stamp">${L.sample}</span>` : ""}</div>
 <p class="res">${s.head}</p>
-<div class="bar" role="img" aria-label="${share(t.ok, t.total)} still linked, ${share(t.lost, t.total)} lost">${seg("a", t.ok)}${seg("b", t.b)}${seg("c", t.empty)}</div>
-<dl class="key">${row("a", "Still linked to an asset", fmt(t.ok))}${row("b", "Link points to nothing", fmt(t.b))}${row("c", "Arrived with an empty field", s.old ? fmt(t.empty) : "not counted")}</dl>
-${s.one ? "" : `<table><thead><tr><th scope="col">Assets field</th><th scope="col">Had an asset</th><th scope="col">Lost</th><th scope="col">Share</th></tr></thead><tbody>${s.rows.map(r => `<tr><th scope="row">${esc(r.name)}</th><td>${fmt(r.c.total)}</td><td>${fmt(r.c.lost)}</td><td>${share(r.c.lost, r.c.total)}</td></tr>`).join("")}</tbody></table>`}
-<h3 class="sh">What this means</h3><p>${s.means}</p>
-${s.next ? `<h3 class="sh">What we suggest</h3><p class="step">${esc(s.next)}</p>` : ""}
-<div class="how"><p>${s.one ? `Counted in Jira for the field "${esc(s.rows[0].name)}"` : "Counted in Jira for each field"}. Search 1 finds the tickets with the field filled, search 2 those whose link points to nothing.${esc(s.only)}${s.miss} Links to the wrong asset can't be counted this way.</p><code>${s.one ? esc(search(2, s.rows[0].name).slice(0, 420)) + (search(2, s.rows[0].name).length > 420 ? " ..." : "") : esc(search(2, "FIELD").slice(0, 420)) + (search(2, "FIELD").length > 420 ? " ..." : "")}</code></div>
-<div class="ft"><span>${esc(s.ct || s.co)}</span>${$("cr").checked ? "<span>Counted with AssetsVault, jamalbadran.com/assets</span>" : ""}</div>`;
+<div class="bar" role="img" aria-label="${L.alt(share(t.ok, t.total), share(t.lost, t.total))}">${seg("a", t.ok)}${seg("b", t.b)}${seg("c", t.empty)}</div>
+<dl class="key">${row("a", L.k[0], fmt(t.ok))}${row("b", L.k[1], fmt(t.b))}${row("c", L.k[2], s.old ? fmt(t.empty) : L.nc)}</dl>
+${s.one ? "" : `<table><thead><tr>${L.th.map(x => `<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${s.rows.map(r => `<tr><th scope="row">${esc(r.name)}</th><td>${fmt(r.c.total)}</td><td>${fmt(r.c.lost)}</td><td>${share(r.c.lost, r.c.total)}</td></tr>`).join("")}</tbody></table>`}
+<h3 class="sh">${L.s[0]}</h3><p>${s.means}</p>
+${s.next ? `<h3 class="sh">${L.s[1]}</h3><p class="step">${esc(s.next)}</p>` : ""}
+<div class="how"><p>${[L.how(s.one ? esc(s.rows[0].name) : ""), L.two, ...s.notes.map(esc), L.wrong].join(" ")}</p><code>${esc(jql.slice(0, 420))}${jql.length > 420 ? " ..." : ""}</code></div>
+<div class="ft"><span>${esc(s.ct || s.co)}</span>${$("cr").checked ? `<span>${L.credit}</span>` : ""}</div>`;
   $("cap").textContent = s.sample ? "Sample. Add your counts and it becomes your report." : "Your report. It stays in this browser.";
 }
 function form() {
@@ -300,7 +386,10 @@ const all = () => { form(); draw() };
 const open = i => { at = i; for (const k of ["f", "o", "n", "b"]) $(k).value = fields[i][k]; all() };
 for (const k of ["f", "o", "n", "b"]) $(k).addEventListener("input", () => { fields[at][k] = $(k).value; all() });
 for (const k of ["p", "d", "h", "co", "cl", "ti", "ct", "col"]) $(k).addEventListener("input", () => { if (k === "h") $("hw").textContent = +digits(val("h")) >= LIM ? "That's more than one search can hold. Write to me and I'll send you a version for that size." : ""; all() });
-$("nx").addEventListener("input", () => { nextIsOurs = false; draw() }); $("cr").addEventListener("change", draw);
+$("nx").addEventListener("input", () => { nextIsOurs = false; draw() });
+$("la").innerHTML = Object.entries(R).map(([k, v]) => `<option value="${k}" lang="${k}">${v.n}</option>`).join(""); $("la").value = HOME;
+$("la").addEventListener("change", () => { const ours = !val("ti") || Object.values(R).some(r => r.title === val("ti")); lang = $("la").value; L = R[lang]; if (ours) $("ti").value = L.title; draw() });
+ $("cr").addEventListener("change", draw);
 $("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.id === "rm") { fields.splice(at, 1); open(Math.max(0, at - 1)); $("f").focus() } else { open(+b.dataset.i); $("tabs").querySelector(`[data-i="${at}"]`).focus() } });
 $("add").addEventListener("click", () => { if (fields.length >= 8) { $("msg").textContent = "One report holds up to 8 fields. Make a second one for the rest."; return } fields.push({ f: "", o: "", n: "", b: "" }); open(fields.length - 1); $("f").focus() });
 $("m").addEventListener("click", () => { const o = $("mb").hidden; $("mb").hidden = !o; $("m").setAttribute("aria-expanded", o); all(); if (o) $("h").focus() });
@@ -310,12 +399,17 @@ const copy = async (text, sel) => { try { await navigator.clipboard.writeText(te
 document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => { const c = $(b.dataset.copy), ok = await copy(c.textContent, c); b.textContent = ok ? "Copied" : "Selected"; setTimeout(() => b.textContent = "Copy", 1800) }));
 
 /* print, or copy as text */
-const needCounts = () => { if (!state.sample) return false; $("msg").textContent = "Add the two counts for the new site first, or the report goes out with sample numbers."; (val("n") ? $("b") : $("n")).focus(); return true };
+const needCounts = () => {
+  const say = (m, id) => { $("msg").textContent = m; $(id).focus(); return true };
+  if (state.sample) return say("Add the two counts for the new site first, or the report goes out with sample numbers.", val("n") ? "b" : "n");
+  const i = fields.findIndex(x => "total" in check(x) && !x.f.trim()); if (i < 0) return false;
+  open(i); return say("Add the name of the Assets field in step 1. It goes on the report.", "f") };
 const ready = () => { $("print").replaceChildren($("sheet").cloneNode(true)); $("print").firstChild.removeAttribute("id") };
 addEventListener("beforeprint", ready);
-$("pr").addEventListener("click", async () => { if (needCounts()) return; const was = document.title; document.title = `Assets link report${val("cl") ? " - " + val("cl") : ""}`; ready(); await Promise.all([...$("print").querySelectorAll("img")].map(i => i.decode().catch(() => {}))); print(); document.title = was });
+$("pr").addEventListener("click", async () => { if (needCounts()) return; const was = document.title; document.title = L.pdf + (val("cl") ? " - " + val("cl") : ""); ready(); await Promise.all([...$("print").querySelectorAll("img")].map(i => i.decode().catch(() => {}))); print(); document.title = was });
 $("tx").addEventListener("click", async () => { if (needCounts()) return; const s = state, t = s.t;
-  const out = [s.title, ...(s.cl ? ["For " + s.cl] : []), s.date, "", s.head + ".", `Still linked to an asset: ${fmt(t.ok)}`, `Link points to nothing: ${fmt(t.b)}`, `Arrived with an empty field: ${s.old ? fmt(t.empty) : "not counted"}`, ...(s.one ? [] : ["", ...s.rows.map(r => `${r.name}: ${fmt(r.c.lost)} of ${fmt(r.c.total)} lost`)]), "", "What this means", s.means, ...(s.next ? ["", "What we suggest", s.next] : []), "", "How it was counted: search 1 finds the tickets with the field filled, search 2 those whose link points to nothing." + s.only + s.miss + " Links to the wrong asset can't be counted this way.", s.one ? search(2, s.rows[0].name) : search(2, "FIELD"), ...(s.ct || val("co") ? ["", s.ct || s.co] : [])].join("\n");
+  const col = lang === "fr" ? "\u00a0: " : ": ";
+  const out = [s.title, ...(s.cl ? [L.forX(s.cl)] : []), s.date, "", s.head + ".", L.k[0] + col + fmt(t.ok), L.k[1] + col + fmt(t.b), L.k[2] + col + (s.old ? fmt(t.empty) : L.nc), ...(s.one ? [] : ["", ...s.rows.map(r => L.line(r.name, fmt(r.c.lost), fmt(r.c.total)))]), "", L.s[0], s.means, ...(s.next ? ["", L.s[1], s.next] : []), "", L.lead + [L.two, ...s.notes, L.wrong].join(" "), search(2, s.one ? s.rows[0].name : "FIELD"), ...(s.ct || val("co") ? ["", s.ct || s.co] : [])].join("\n");
   $("msg").textContent = await copy(out) ? "Copied. Paste it into an email or a ticket." : "Your browser didn't allow copying. Use Print or save as PDF." });
 
 $("form").addEventListener("submit", async ev => {
