@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AssetsVault guide</title>
+<meta name="description" content="How to bring back deleted Assets objects in Jira Service Management, compare two dates, and export or copy a schema.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jamalbadran.com/assetsvault/">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBc3NldHNWYXVsdCBBcHAgSWNvbiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhdi1iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMDY2NDQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMDg3NUEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEwOCIgZmlsbD0idXJsKCNhdi1iZykiLz48cGF0aCBkPSJNMjU2IDg0IEwzOTQgMTM2IFYyNTQgQzM5NCAzNDIgMzMyIDQwNiAyNTYgNDM0IEMxODAgNDA2IDExOCAzNDIgMTE4IDI1NCBWMTM2IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGxpbmUgeDE9IjI1NiIgeTE9IjE4NCIgeDI9IjE5MCIgeTI9IjI5MiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMjU2IiB5MT0iMTg0IiB4Mj0iMzIyIiB5Mj0iMjkyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxOTAiIHkxPSIyOTIiIHgyPSIzMjIiIHkyPSIyOTIiIHN0cm9rZT0iI0FCRjVEMSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMTg0IiByPSIyOCIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjI5MiIgcj0iMjQiIGZpbGw9IiNBQkY1RDEiLz48Y2lyY2xlIGN4PSIzMjIiIGN5PSIyOTIiIHI9IjI0IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMTg0IiByPSIxMCIgZmlsbD0iIzAwNjY0NCIvPjwvc3ZnPg==">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url("/assets/schibsted.woff2") format("woff2");font-weight:400 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0b2a20;font:400 18px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+header{background:#06281d}.w{max-width:760px;margin:0 auto;padding:0 24px}
+header a{display:inline-flex;align-items:center;gap:12px;padding:20px 0;color:#fff;font-weight:660;font-size:20px;letter-spacing:-.012em;text-decoration:none}header svg{width:36px;height:36px;display:block}
+nav{border-bottom:1px solid #cfe0d7}nav .w{display:flex;flex-wrap:wrap;gap:0 clamp(12px,5vw,24px)}nav a{color:#006644;font-weight:600;font-size:16px;padding:14px 0 11px;text-decoration:none;border-bottom:3px solid transparent}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav [aria-current]{color:#0b2a20;border-color:#006644}
+h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}
+p,ul,ol{margin:0 0 14px}ul,ol{padding-left:22px}li{margin:0 0 6px}.d{color:#466257}main a{color:#006644;font-weight:600;text-underline-offset:3px}:focus-visible{outline:3px solid #006644;outline-offset:3px}header :focus-visible{outline-color:#abf5d1}
+code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}
+.t{overflow-x:auto;margin:6px 0 20px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid #cfe0d7}th{font-weight:660;border-bottom-color:#006644}
+@media(max-width:350px){nav a{font-size:15px}}
+main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40px;color:#466257;font-size:15.5px;line-height:1.5}footer p{margin:0}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="/assetsvault/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a></div></header>
+<nav aria-label="AssetsVault"><div class="w"><a href="/assetsvault/" aria-current="page">Guide</a><a href="/assetsvault/privacy/">Privacy</a><a href="/assetsvault/security/">Security</a><a href="/assetsvault/terms/">Terms</a></div></nav>
+<main class="w">
+<h1>AssetsVault guide</h1>
+<p>AssetsVault brings back deleted Assets objects in Jira Service Management, and shows what changed between two dates. It also exports schemas and copies them to another schema or site.</p>
+<h2>Install</h2>
+<p>AssetsVault isn't on the Atlassian Marketplace yet. Once it is, you install it like this:</p>
+<ol>
+<li>Open <strong>Apps &gt; Explore more apps</strong> in Jira and search for AssetsVault.</li>
+<li>Choose <strong>Try it free</strong>. A Jira admin has to approve the install.</li>
+<li>Open <strong>Apps &gt; AssetsVault</strong>. The first time, choose <strong>Allow access</strong>.</li>
+</ol>
+<p>You need a paid Jira Service Management plan: Standard, Premium or Enterprise. Assets is part of all three.</p>
+<p>The first daily snapshot is taken within a day. To be covered right away, open <strong>Snapshots</strong> and choose <strong>Capture Snapshot</strong> for your important schemas. AssetsVault can only bring back what is in a snapshot.</p>
+<h2>Bring back deleted objects</h2>
+<ol>
+<li>Open <strong>Deleted objects</strong> and choose the schema.</li>
+<li>Choose a snapshot from before the accident, and then <strong>Find deleted objects</strong>.</li>
+<li>Select the objects you want back, and choose <strong>Bring back</strong>.</li>
+<li>Check the plan, choose <strong>Start Restore</strong>, and keep the tab open until it finishes.</li>
+</ol>
+<p>What comes back:</p>
+<ul>
+<li>The object with its values, in the schema and object type it was in. If the object type was deleted too, it is created again.</li>
+<li>Its links to other objects.</li>
+<li>The links that other objects had to it. They are added next to the links those objects have today. Where only one link fits and someone has chosen a new one, the new one stays, and the page tells you.</li>
+</ul>
+<p>Good to know:</p>
+<ul>
+<li>Every object gets a new key, because Assets does not give an old key again. The Audit CSV of the job lists the old and the new key.</li>
+<li>Jira work items that pointed to a deleted object have to be linked to the new one by hand. <a href="/assets/">This free check</a> counts them.</li>
+<li>An attribute that was removed from an object type is not created again. Its old values are left out, and the plan says so.</li>
+<li>Objects your account cannot see look deleted to you. If there are any, the page warns you. Let someone who sees the whole schema do it, or objects may end up twice.</li>
+<li>Links from objects in other schemas are not added again.</li>
+<li>Up to 5,000 objects per round.</li>
+<li>On my test site, 3 deleted objects and the 1,056 links around them came back in about two and a half minutes. Your time depends on the site.</li>
+</ul>
+<h2>Export a schema</h2>
+<ol>
+<li>Pick a schema. To export only part of it, type an AQL filter such as <code>objectType = &quot;Server&quot;</code>.</li>
+<li>Choose Excel, a ZIP of CSV files, or JSON. Keep the tab open while the objects are read.</li>
+<li>The summary shows how many objects were exported out of the total. If the number is lower, your account cannot see the rest.</li>
+</ol>
+<p>Choose JSON if you want to restore the schema later.</p>
+<h2>Restore into another schema or site</h2>
+<ol>
+<li>In the source site, export the schema as JSON.</li>
+<li>In the target site, open <strong>Restore</strong> and load the file.</li>
+<li>Create a new schema, or choose an existing one. Object types and attributes with the same name are reused.</li>
+<li>Choose <strong>Show Restore Plan</strong> and check the numbers.</li>
+<li>Choose <strong>Start Restore</strong> and keep the tab open until it finishes.</li>
+<li>When it ends, the page lists anything that was left out. The Audit CSV has the full log.</li>
+</ol>
+<p>On my test site, 1,055 objects with 2,103 links took just under 5 minutes. Your time depends on the site.</p>
+<p>Restoring from a file adds objects. It does not update or delete objects that are already in the target, so running it twice into the same schema creates duplicates.</p>
+<p>Things to know:</p>
+<ul>
+<li>A reference that is required in the source is created as optional, because objects have to exist before they can be linked. The log lists these attributes, so that you can make them required again.</li>
+<li>Statuses and reference types are matched by name. Missing ones are created in the target schema. That needs the Object Schema Managers role there.</li>
+<li>People are matched by Atlassian account, and groups by name. If one does not exist in the target, that one field stays empty and the log says which.</li>
+<li>Restored objects count toward your plan's Assets object allowance, like any other object. Atlassian does not count objects in sandboxes.</li>
+<li>Attachments, avatars, history and comments are not restored.</li>
+<li>A few newer attribute types, such as Tag and external references, cannot be created by apps yet. They are skipped and named in the log.</li>
+</ul>
+<h2>Snapshots and changes</h2>
+<ul>
+<li>Choose <strong>Capture Snapshot</strong> at any time, or let the app take one every day.</li>
+<li>Daily snapshots start by themselves, within a day of installing. They cover every schema the app can read. That is normally all of them, because Jira adds apps to your Jira Service Management users group.</li>
+<li>If you closed a schema to that group, it gets no daily snapshot. To add it, open the schema in Assets, choose <strong>··· &gt; Schema settings &gt; Roles</strong>, and add AssetsVault under <strong>Object schema users</strong>, in the <strong>Apps</strong> column.</li>
+<li>Daily snapshots are kept for 14 days, then one per week up to 90 days. Snapshots you take yourself stay until you delete them.</li>
+<li>In <strong>Compare</strong>, choose a schema and two of its snapshots. Very large reports list the first changes in full and always count all of them.</li>
+</ul>
+<p>A snapshot you take yourself contains only the objects you can see. Compare like with like: manual with manual, daily with daily.</p>
+<h2>Messages in the job log</h2>
+<div class="t" tabindex="0"><table><thead><tr><th>Code</th><th>Meaning</th><th>What to do</th></tr></thead><tbody>
+<tr><td><code>OBJECT_CREATE_FAILED</code></td><td>Assets refused one object</td><td>The message gives the reason. Fix it and add the object by hand</td></tr>
+<tr><td><code>VALUE_NOT_ACCEPTED</code></td><td>The object was created, but the target refused one value, such as an unknown person</td><td>Fill the field in by hand</td></tr>
+<tr><td><code>CONFIG_CREATE_FAILED</code></td><td>A status or reference type could not be created</td><td>Ask for the Object Schema Managers role, or create it by hand</td></tr>
+<tr><td><code>ATTRIBUTE_CREATE_FAILED</code></td><td>One attribute was not created</td><td>Create it in Assets</td></tr>
+<tr><td><code>REQUIRED_REFERENCE_RELAXED</code></td><td>A required reference was made optional</td><td>Make it required again after the restore</td></tr>
+<tr><td><code>OBJECT_BROUGHT_BACK</code></td><td>A deleted object is back</td><td>The message gives the old and the new key</td></tr>
+<tr><td><code>LINK_REPLACED_SINCE</code></td><td>An object that linked to a deleted one links to something else now</td><td>Nothing, or change the link by hand</td></tr>
+<tr><td><code>REFERENCE_UPDATE_FAILED</code></td><td>Assets refused the links of one object</td><td>The message gives the reason. Add the link by hand</td></tr>
+<tr><td><code>UNRESOLVED_REFERENCE</code></td><td>A link points at an object outside the file</td><td>Export without a filter, or add the link by hand</td></tr>
+<tr><td><code>SCHEDULED_SNAPSHOT_NO_ACCESS</code></td><td>The daily snapshot could not run</td><td>Add AssetsVault under Schema settings &gt; Roles &gt; Object schema users &gt; Apps</td></tr>
+</tbody></table></div>
+<h2>Support</h2>
+<p>Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a>. Please include the job's Audit CSV. You'll get an answer within 2 business days.</p>
+</main>
+<footer><div class="w"><p>Made by Jamal Badran. AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian.</p></div></footer>
+</body>
+</html>
