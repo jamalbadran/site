@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AssetsVault guide</title>
-<meta name="description" content="How to bring back deleted Assets objects in Jira Service Management, compare two dates, and export or copy a schema.">
+<meta name="description" content="How to bring back deleted Assets objects in Jira Service Management, link work items to them again, compare two dates, and export or copy a schema.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://jamalbadran.com/assetsvault/">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBc3NldHNWYXVsdCBBcHAgSWNvbiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhdi1iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMDY2NDQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMDg3NUEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEwOCIgZmlsbD0idXJsKCNhdi1iZykiLz48cGF0aCBkPSJNMjU2IDg0IEwzOTQgMTM2IFYyNTQgQzM5NCAzNDIgMzMyIDQwNiAyNTYgNDM0IEMxODAgNDA2IDExOCAzNDIgMTE4IDI1NCBWMTM2IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGxpbmUgeDE9IjI1NiIgeTE9IjE4NCIgeDI9IjE5MCIgeTI9IjI5MiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMjU2IiB5MT0iMTg0IiB4Mj0iMzIyIiB5Mj0iMjkyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxsaW5lIHgxPSIxOTAiIHkxPSIyOTIiIHgyPSIzMjIiIHkyPSIyOTIiIHN0cm9rZT0iI0FCRjVEMSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMTg0IiByPSIyOCIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjI5MiIgcj0iMjQiIGZpbGw9IiNBQkY1RDEiLz48Y2lyY2xlIGN4PSIzMjIiIGN5PSIyOTIiIHI9IjI0IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMTg0IiByPSIxMCIgZmlsbD0iIzAwNjY0NCIvPjwvc3ZnPg==">
@@ -14,9 +14,9 @@
 header{background:#06281d}.w{max-width:760px;margin:0 auto;padding:0 24px}
 header a{display:inline-flex;align-items:center;gap:12px;padding:20px 0;color:#fff;font-weight:660;font-size:20px;letter-spacing:-.012em;text-decoration:none}header svg{width:36px;height:36px;display:block}
 nav{border-bottom:1px solid #cfe0d7}nav .w{display:flex;flex-wrap:wrap;gap:0 clamp(12px,5vw,24px)}nav a{color:#006644;font-weight:600;font-size:16px;padding:14px 0 11px;text-decoration:none;border-bottom:3px solid transparent}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav [aria-current]{color:#0b2a20;border-color:#006644}
-h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}
+h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}h3{margin:28px 0 8px;font-size:19px;line-height:1.3;font-weight:660}
 p,ul,ol{margin:0 0 14px}ul,ol{padding-left:22px}li{margin:0 0 6px}.d{color:#466257}main a{color:#006644;font-weight:600;text-underline-offset:3px}:focus-visible{outline:3px solid #006644;outline-offset:3px}header :focus-visible{outline-color:#abf5d1}
-code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}
+code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}td code{white-space:nowrap}
 .t{overflow-x:auto;margin:6px 0 20px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid #cfe0d7}th{font-weight:660;border-bottom-color:#006644}
 @media(max-width:350px){nav a{font-size:15px}}
 main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40px;color:#466257;font-size:15.5px;line-height:1.5}footer p{margin:0}
@@ -27,7 +27,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <nav aria-label="AssetsVault"><div class="w"><a href="/assetsvault/" aria-current="page">Guide</a><a href="/assetsvault/privacy/">Privacy</a><a href="/assetsvault/security/">Security</a><a href="/assetsvault/terms/">Terms</a></div></nav>
 <main class="w">
 <h1>AssetsVault guide</h1>
-<p>AssetsVault brings back deleted Assets objects in Jira Service Management, links your work items to them again, and shows what changed between two dates. It also exports schemas and copies them to another schema or site.</p>
+<p>AssetsVault brings back deleted Assets objects in Jira Service Management, and shows what changed between two dates. It links work items to their objects again, also after a move or a merge of sites. And it exports schemas and copies them to another schema or site.</p>
 <h2>Install</h2>
 <p>AssetsVault isn't on the Atlassian Marketplace yet. Once it is, you install it like this:</p>
 <ol>
@@ -61,7 +61,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <li>On my test site, 3 deleted objects and the 1,056 links around them came back in about two and a half minutes. Your time depends on the site.</li>
 </ul>
 <h2>Link work items again</h2>
-<p>When an object is deleted, Jira work items no longer show it. Once the object is back, AssetsVault puts it into those work items again.</p>
+<p>When an object is deleted, Jira work items no longer show it. Once the object is back, AssetsVault puts it into those work items again. If your objects came with a move, a merge or an import, go to the next part.</p>
 <ol>
 <li>When the objects are back, choose <strong>Find the work items that pointed to them</strong>. Or open <strong>Work items</strong> at any time later, choose the schema, and then <strong>Find work items</strong>.</li>
 <li>Check the list. It shows each work item, the field, the old key and the new key. To try it on one first, untick the others.</li>
@@ -71,13 +71,51 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <p>Good to know:</p>
 <ul>
 <li>It covers objects that AssetsVault brought back, and the work items you can see and edit.</li>
-<li>Objects that a field still shows stay in it. A field that someone has filled in since is left alone.</li>
+<li>Objects that still exist stay in their field. A field that someone has filled in since is left alone.</li>
 <li>AssetsVault reads every work item again after saving it. If Jira says &quot;saved&quot; and the object isn't there, the run stops.</li>
 <li>Each change is made in your name. It adds a line to the history of the work item, gives it a new &quot;Updated&quot; date, and can start automation rules that react to edits.</li>
 <li>If you're a Jira admin, watchers get no email about it. For anyone else, Jira may send one per work item.</li>
 <li>Jira can lock a work item, often a closed one, or leave a field off the edit screen. A Jira admin can tick a box, and AssetsVault tries those too.</li>
 <li>If other objects in the same field are still deleted, the work item is left as it is until you bring them back too, or tick the box that drops them.</li>
 <li>Up to 5,000 fields per round.</li>
+</ul>
+<h2>Link work items after a move, a merge or an import</h2>
+<p>When a Jira site is moved, copied or merged, the objects can get new keys, and work items can lose them. The same happens when someone deletes objects and imports them again. AssetsVault finds these work items, shows what the lost objects were called, and looks for the ones of today.</p>
+<ol>
+<li>Open <strong>Work items</strong>, choose <strong>They are here under a new key</strong>, and then <strong>Find work items</strong>. Nothing changes yet.</li>
+<li>The page lists every lost object: its old number, its old name if there is one, the work items that lost it, and the object of today.</li>
+<li>Start with the rows marked <strong>Check</strong>. Choose the right object, or <strong>None of these</strong>.</li>
+<li>Then look through the matched ones. &quot;Name&quot; in the last column means that no other object you can see has the old object's name. The search box finds a row by a name, a key or a work item.</li>
+<li>Choose <strong>Link work items again</strong> and confirm. Keep the tab open until it finishes.</li>
+<li>The page lists what was left as it is, with the reason. The Audit CSV shows what every work item was linked to before.</li>
+</ol>
+<p>If objects have no match, open <strong>Match more</strong>. You can give it one of these:</p>
+<ul>
+<li>The name of an attribute, if your new objects keep their old key in one.</li>
+<li>A list with the columns &quot;Old key&quot; and &quot;New key&quot;, as an Excel or CSV file, or pasted into the box.</li>
+<li>An export of the old site: AssetsVault's JSON file, or an Excel or CSV file with the columns &quot;Key&quot; and &quot;Name&quot;. The objects are then found by these names.</li>
+<li>The page's own list. Choose <strong>Download the list (Excel)</strong>, fill in &quot;New key&quot;, save it, and load it again.</li>
+</ul>
+<p>For a single object, you can also type the new key into its row.</p>
+<h3>Old links without a match</h3>
+<p>One link to an object of another site is enough, and Jira shows an error in every filled-in Assets field of that work item, also in the ones that are fine. <a href="https://support.atlassian.com/jira/kb/assets-custom-fields-dont-load-for-migrated-issues/">Atlassian describes it here</a>. So a work item is only repaired when no old link is left in it.</p>
+<ul>
+<li>If nothing on this site stands for an old object, choose <strong>No match</strong> in the list and tick its row. The old links to it are then removed from the work items. Nothing is ticked there unless you do it.</li>
+<li>Above the button, the page says how many work items would keep an old link.</li>
+<li>A removed link can't be put back. Its number, and the name if there was one, stay in the Audit CSV. Try it with one row first.</li>
+</ul>
+<h3>Good to know</h3>
+<ul>
+<li>An old number is never enough for a match, because this site may use the same number for something else.</li>
+<li>Some lost objects can't be named, and some have a new name today. For those, you have to give the match yourself.</li>
+<li>A change can't be taken back: AssetsVault can't restore a link to an object that is gone. Its number stays in the Audit CSV. Try it with a few objects first, and untick the others.</li>
+<li>A field changes as a whole. If it lost two objects and only one of them is ticked, it's left as it is.</li>
+<li>If someone edits a work item while you look at the list, their change stays.</li>
+<li>Objects on this site that your account can't see look deleted to you. If there are any, the page warns you, and you can't tick an object that looks deleted here for removal.</li>
+<li>On my test site, the search took less than 30 seconds for 9,866 filled-in fields. Names alone gave a match for 156 of 426 lost objects, enough to repair 7,127 of 8,338 work items completely.</li>
+<li>It has run on a Cloud site that was copied, and not yet on one that came from Data Center. Start with a few objects there, and write to me if something looks wrong.</li>
+<li>More than 5,000 fields run as several jobs, one after the other. <strong>Download Audit CSV</strong> on the page gives you all of them in one file.</li>
+<li>What the last part says about history, automation rules, emails and locked work items holds here too.</li>
 </ul>
 <h2>Export a schema</h2>
 <ol>
@@ -123,12 +161,13 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <tr><td><code>ATTRIBUTE_CREATE_FAILED</code></td><td>One attribute was not created</td><td>Create it in Assets</td></tr>
 <tr><td><code>REQUIRED_REFERENCE_RELAXED</code></td><td>A required reference was made optional</td><td>Make it required again after the restore</td></tr>
 <tr><td><code>OBJECT_BROUGHT_BACK</code></td><td>A deleted object is back</td><td>The message gives the old and the new key</td></tr>
-<tr><td><code>BEFORE_RELINK</code></td><td>The object numbers that work items had before they were changed</td><td>Nothing. Keep the file if you want to be able to look them up</td></tr>
-<tr><td><code>WORK_ITEM_RELINKED</code></td><td>A work item shows its object again</td><td>The message gives the old and the new key</td></tr>
+<tr><td><code>BEFORE_RELINK</code></td><td>The object numbers that work items had before they were changed. In <code>441e6be4:55</code>, the first part stands for the old site</td><td>Nothing. Keep the file if you want to be able to look them up</td></tr>
+<tr><td><code>WORK_ITEM_RELINKED</code></td><td>A work item shows its object again</td><td>The message gives the old key or name, and the new key</td></tr>
+<tr><td><code>OLD_LINK_REMOVED</code></td><td>An old link without a match was removed, because you ticked it</td><td>The message gives the old name or number</td></tr>
 <tr><td><code>WORK_ITEM_NOT_SAVED</code></td><td>Jira refused the change</td><td>The message gives the reason. If the work item is locked, a Jira admin can tick the box for those and try again</td></tr>
 <tr><td><code>OTHER_OBJECTS_STILL_DELETED</code></td><td>The field was linked to other objects that are still deleted</td><td>Bring those back too, then search again</td></tr>
-<tr><td><code>JIRA_DOES_NOT_SHOW_ALL</code></td><td>Jira left out an object that exists, so the work item was not changed</td><td>Search again a few minutes later</td></tr>
-<tr><td><code>SAVED_BUT_NOT_THERE</code></td><td>Jira said &quot;saved&quot;, but the object isn't there. The run stopped</td><td>Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and include the Audit CSV</td></tr>
+<tr><td><code>OTHER_OBJECTS_NOT_MATCHED</code></td><td>The field was linked to another object that wasn't ticked</td><td>Search again, and tick that one too</td></tr>
+<tr><td><code>SAVED_BUT_NOT_THERE</code></td><td>Jira said &quot;saved&quot;, but the field doesn't hold the change. The run stopped</td><td>Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and include the Audit CSV</td></tr>
 <tr><td><code>LINK_REPLACED_SINCE</code></td><td>An object that linked to a deleted one links to something else now</td><td>Nothing, or change the link by hand</td></tr>
 <tr><td><code>REFERENCE_UPDATE_FAILED</code></td><td>Assets refused the links of one object</td><td>The message gives the reason. Add the link by hand</td></tr>
 <tr><td><code>UNRESOLVED_REFERENCE</code></td><td>A link points at an object outside the file</td><td>Export without a filter, or add the link by hand</td></tr>

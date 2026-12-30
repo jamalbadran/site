@@ -14,9 +14,9 @@
 header{background:#06281d}.w{max-width:760px;margin:0 auto;padding:0 24px}
 header a{display:inline-flex;align-items:center;gap:12px;padding:20px 0;color:#fff;font-weight:660;font-size:20px;letter-spacing:-.012em;text-decoration:none}header svg{width:36px;height:36px;display:block}
 nav{border-bottom:1px solid #cfe0d7}nav .w{display:flex;flex-wrap:wrap;gap:0 clamp(12px,5vw,24px)}nav a{color:#006644;font-weight:600;font-size:16px;padding:14px 0 11px;text-decoration:none;border-bottom:3px solid transparent}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav [aria-current]{color:#0b2a20;border-color:#006644}
-h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}
+h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}h3{margin:28px 0 8px;font-size:19px;line-height:1.3;font-weight:660}
 p,ul,ol{margin:0 0 14px}ul,ol{padding-left:22px}li{margin:0 0 6px}.d{color:#466257}main a{color:#006644;font-weight:600;text-underline-offset:3px}:focus-visible{outline:3px solid #006644;outline-offset:3px}header :focus-visible{outline-color:#abf5d1}
-code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}
+code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}td code{white-space:nowrap}
 .t{overflow-x:auto;margin:6px 0 20px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid #cfe0d7}th{font-weight:660;border-bottom-color:#006644}
 @media(max-width:350px){nav a{font-size:15px}}
 main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40px;color:#466257;font-size:15.5px;line-height:1.5}footer p{margin:0}
@@ -42,6 +42,8 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <li>A restore adds objects, and adds links to existing objects. It never deletes an object.</li>
 <li>If someone has replaced a link since the accident, the new link stays and the page tells you.</li>
 <li>Work items change only after you confirm the list. The app changes their Assets fields and nothing else, reads each one again after saving it, and stops if the object isn't there.</li>
+<li>After a move or a merge, the app suggests which new object stands for an old one. Anything it isn't sure about stays unticked until you decide.</li>
+<li>An old link without a match is removed only if you tick it. The Audit CSV keeps its number.</li>
 <li>Work items that Jira locks for editing are left alone, unless a Jira admin ticks the box that includes them.</li>
 <li>Every step of a snapshot, a restore or a change to work items checks that it's the same person who started it.</li>
 </ul>
@@ -52,8 +54,8 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <tr><td>Write schemas, object types and attributes</td><td>Creating what is missing when you restore into a new schema, or when an object type was deleted too</td></tr>
 <tr><td>Read and write statuses and reference types</td><td>Matching them by name, and creating one that is missing in the target</td></tr>
 <tr><td><code>read:servicedesk-request</code></td><td>Finding your site's Assets workspace. The app doesn't read requests</td></tr>
-<tr><td><code>read:jira-work</code></td><td>Finding the work items that lost a deleted object, and checking whether you're a Jira admin. Of a work item, the app reads the key and the Assets fields</td></tr>
-<tr><td><code>write:jira-work</code></td><td>Linking those work items to the object that came back, after you confirm</td></tr>
+<tr><td><code>read:jira-work</code></td><td>Finding the work items that lost an object, and checking whether you're a Jira admin. Of a work item, the app reads the key, the time of the last edit, the Assets fields and the history of those fields</td></tr>
+<tr><td><code>write:jira-work</code></td><td>Linking those work items to their object again, and removing old links you ticked for that, after you confirm</td></tr>
 <tr><td><code>read:jira-user</code></td><td>Atlassian asks for it on the call that reads the Assets fields. The app doesn't read user profiles</td></tr>
 <tr><td><code>report:personal-data</code></td><td>Asking Atlassian once a week which stored accounts are closed</td></tr>
 <tr><td><code>storage:app</code></td><td>Storing snapshots and job logs in Atlassian's database for apps</td></tr>
@@ -61,6 +63,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <h2>Files you load and files you get</h2>
 <ul>
 <li>A JSON file is checked before the app uses it, and parts that could harm the page are removed.</li>
+<li>A list of old and new keys is read in your browser. Only the keys and names of objects that your work items lost go on to the app.</li>
 <li>Text that a spreadsheet could run as a formula is made harmless in Excel and CSV files.</li>
 </ul>
 <h2>Libraries and error messages</h2>
