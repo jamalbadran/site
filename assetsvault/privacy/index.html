@@ -38,11 +38,13 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <h2>What the app stores</h2>
 <p>Everything is stored in the database that Atlassian runs for apps (Forge SQL). Every Atlassian site has its own. The data stays in the location your admin chose for Jira, if your plan has data residency.</p>
 <div class="t" tabindex="0"><table><thead><tr><th>What</th><th>Why</th><th>How long</th></tr></thead><tbody>
-<tr><td>Snapshots: how a schema is built, and the key, name and values of each object</td><td>To find deleted objects, bring them back, and compare two dates</td><td>Daily ones for 14 days, then one a week up to 90 days. Snapshots you take yourself stay until someone deletes them</td></tr>
+<tr><td>Snapshots: how a schema is built, and the key, name and values of each object</td><td>To find deleted objects, bring them back, and compare two dates</td><td>Daily ones for 14 days, then one a week up to 90 days. Snapshots you take yourself stay until someone deletes them. One that isn't finished, for example because its tab was closed, is deleted within two days</td></tr>
 <tr><td>People named in your objects: account ID and display name</td><td>To show names in a comparison</td><td>Until the account is closed, or the app is uninstalled</td></tr>
-<tr><td>Jobs: who started a snapshot or restore (account ID), when, and a log with object keys, names and error messages</td><td>To show progress and to make the Audit CSV</td><td>Until the app is uninstalled</td></tr>
+<tr><td>Jobs: who started a snapshot, a restore or a change to work items (account ID), when, and a log with object keys and names, keys of work items, field names and error messages</td><td>To show progress and to make the Audit CSV</td><td>Until the app is uninstalled</td></tr>
 <tr><td>The old and new ID and key of objects that came back</td><td>To give links back, and not to restore an object twice</td><td>Until the app is uninstalled</td></tr>
 </tbody></table></div>
+<h2>What the app reads in Jira</h2>
+<p>Only when you use <strong>Work items</strong>, the app goes through the work items you can see. It asks Jira for their key and their Assets fields. It doesn't ask for the title, the description, comments, attachments or the people on them.</p>
 <h2>Names and email addresses</h2>
 <ul>
 <li>For fields that hold a person, such as &quot;Owner&quot;, the app stores the account ID and the display name. It doesn't store the email address of the account.</li>
@@ -59,7 +61,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <h2>Files and logs</h2>
 <ul>
 <li>Excel, CSV and JSON files are made in your browser and saved on your computer.</li>
-<li>Atlassian keeps technical logs for apps, and I can read them to fix errors. AssetsVault writes error messages there, and how many accounts it reported. An error message can include text that Assets sent back.</li>
+<li>Atlassian keeps technical logs for apps, and I can read them to fix errors. AssetsVault writes there what kind of error happened and where in its code, and how many accounts it reported. It writes no text from your objects or work items.</li>
 </ul>
 <h2>What Atlassian tells me about customers</h2>
 <p>Atlassian shows me which sites installed the app, when, and which version they have. For paid apps it also gives partners a report with the customer's company, contact name and email address. I use it for support, licences and important news about the app. I don't sell it or pass it on.</p>

@@ -37,11 +37,13 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 </ul>
 <h2>What it may do, and as whom</h2>
 <ul>
-<li>Everything you do in the app is done with your own Assets permissions. It can't create or change anything that you couldn't.</li>
+<li>Everything you do in the app is done with your own permissions in Assets and Jira. It can't create or change anything that you couldn't.</li>
 <li>Only the daily snapshot runs as the app itself, and it only reads Assets. It covers the schemas that the app's account can open.</li>
 <li>A restore adds objects, and adds links to existing objects. It never deletes an object.</li>
 <li>If someone has replaced a link since the accident, the new link stays and the page tells you.</li>
-<li>Every step of a snapshot or restore checks that it's the same person who started it.</li>
+<li>Work items change only after you confirm the list. The app changes their Assets fields and nothing else, reads each one again after saving it, and stops if the object isn't there.</li>
+<li>Work items that Jira locks for editing are left alone, unless a Jira admin ticks the box that includes them.</li>
+<li>Every step of a snapshot, a restore or a change to work items checks that it's the same person who started it.</li>
 </ul>
 <h2>The permissions it asks for</h2>
 <div class="t" tabindex="0"><table><thead><tr><th>Permission</th><th>What for</th></tr></thead><tbody>
@@ -50,7 +52,9 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <tr><td>Write schemas, object types and attributes</td><td>Creating what is missing when you restore into a new schema, or when an object type was deleted too</td></tr>
 <tr><td>Read and write statuses and reference types</td><td>Matching them by name, and creating one that is missing in the target</td></tr>
 <tr><td><code>read:servicedesk-request</code></td><td>Finding your site's Assets workspace. The app doesn't read requests</td></tr>
-<tr><td><code>read:jira-work</code></td><td>Checking whether you're a Jira admin. The app doesn't read work items</td></tr>
+<tr><td><code>read:jira-work</code></td><td>Finding the work items that lost a deleted object, and checking whether you're a Jira admin. Of a work item, the app reads the key and the Assets fields</td></tr>
+<tr><td><code>write:jira-work</code></td><td>Linking those work items to the object that came back, after you confirm</td></tr>
+<tr><td><code>read:jira-user</code></td><td>Atlassian asks for it on the call that reads the Assets fields. The app doesn't read user profiles</td></tr>
 <tr><td><code>report:personal-data</code></td><td>Asking Atlassian once a week which stored accounts are closed</td></tr>
 <tr><td><code>storage:app</code></td><td>Storing snapshots and job logs in Atlassian's database for apps</td></tr>
 </tbody></table></div>
@@ -58,6 +62,11 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <ul>
 <li>A JSON file is checked before the app uses it, and parts that could harm the page are removed.</li>
 <li>Text that a spreadsheet could run as a formula is made harmless in Excel and CSV files.</li>
+</ul>
+<h2>Libraries and error messages</h2>
+<ul>
+<li>Before every release, the libraries in the app are checked against the public list of known security holes.</li>
+<li>The full text of an error goes to the person on the page, and into the job log on your own site. The technical logs that I can read get only the kind of error and the place in the code.</li>
 </ul>
 <h2>Report a problem</h2>
 <p>If you find a security problem, write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> with &quot;Security&quot; in the subject. Please don't post it in public before it's fixed.</p>
