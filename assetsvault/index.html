@@ -104,6 +104,14 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <li>Above the button, the page says how many work items would keep an old link.</li>
 <li>A removed link can't be put back. Its number, and the name if there was one, stay in the Audit CSV. Try it with one row first.</li>
 </ul>
+<h3>Fields with a filter</h3>
+<p>An Assets field can have a filter in its settings, for example only laptops that aren't retired. Jira then refuses every object that the filter leaves out, also in an old work item. AssetsVault leaves these work items as they are and names the fields. A Jira admin can link them too:</p>
+<ol>
+<li>Open the settings of the field. The link is below the result. Choose <strong>Edit Assets object/s field configuration</strong>.</li>
+<li>Write down its two filters, the one based on Assets data and the one based on work item data, and empty them.</li>
+<li>Search again and link the rest.</li>
+<li>Put the filters back. The links stay.</li>
+</ol>
 <h3>Good to know</h3>
 <ul>
 <li>An old number is never enough for a match, because this site may use the same number for something else.</li>
@@ -112,7 +120,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <li>A field changes as a whole. If it lost two objects and only one of them is ticked, it's left as it is.</li>
 <li>If someone edits a work item while you look at the list, their change stays.</li>
 <li>Objects on this site that your account can't see look deleted to you. If there are any, the page warns you, and you can't tick an object that looks deleted here for removal.</li>
-<li>On my test site, the search took less than 30 seconds for 9,866 filled-in fields. Names alone gave a match for 156 of 426 lost objects, enough to repair 7,127 of 8,338 work items completely.</li>
+<li>On my test site, the search took less than a minute for 9,866 filled-in fields. Names alone gave a match for 156 of 426 lost objects. They stand for every lost link in 7,127 of 8,338 work items. At least 75 of these work items have a field whose filter keeps the new object out.</li>
 <li>It has run on a Cloud site that was copied, and not yet on one that came from Data Center. Start with a few objects there, and write to me if something looks wrong.</li>
 <li>More than 5,000 fields run as several jobs, one after the other. <strong>Download Audit CSV</strong> on the page gives you all of them in one file.</li>
 <li>What the last part says about history, automation rules, emails and locked work items holds here too.</li>
@@ -165,6 +173,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <tr><td><code>WORK_ITEM_RELINKED</code></td><td>A work item shows its object again</td><td>The message gives the old key or name, and the new key</td></tr>
 <tr><td><code>OLD_LINK_REMOVED</code></td><td>An old link without a match was removed, because you ticked it</td><td>The message gives the old name or number</td></tr>
 <tr><td><code>WORK_ITEM_NOT_SAVED</code></td><td>Jira refused the change</td><td>The message gives the reason. If the work item is locked, a Jira admin can tick the box for those and try again</td></tr>
+<tr><td><code>FILTER_OF_FIELD</code></td><td>The filter in the settings of the field leaves the new object out</td><td>See &quot;Fields with a filter&quot;</td></tr>
 <tr><td><code>OTHER_OBJECTS_STILL_DELETED</code></td><td>The field was linked to other objects that are still deleted</td><td>Bring those back too, then search again</td></tr>
 <tr><td><code>OTHER_OBJECTS_NOT_MATCHED</code></td><td>The field was linked to another object that wasn't ticked</td><td>Search again, and tick that one too</td></tr>
 <tr><td><code>SAVED_BUT_NOT_THERE</code></td><td>Jira said &quot;saved&quot;, but the field doesn't hold the change. The run stopped</td><td>Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a> and include the Audit CSV</td></tr>
