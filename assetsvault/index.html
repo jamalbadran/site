@@ -13,17 +13,17 @@
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#0b2a20;font:400 18px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
 header{background:#06281d}.w{max-width:760px;margin:0 auto;padding:0 24px}
 header a{display:inline-flex;align-items:center;gap:12px;padding:20px 0;color:#fff;font-weight:660;font-size:20px;letter-spacing:-.012em;text-decoration:none}header svg{width:36px;height:36px;display:block}
-nav{border-bottom:1px solid #cfe0d7}nav .w{display:flex;flex-wrap:wrap;gap:0 clamp(8px,2.8vw,24px)}nav a{color:#006644;font-weight:600;font-size:clamp(14px,4.2vw,16px);padding:14px 0 11px;text-decoration:none;border-bottom:3px solid transparent}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav [aria-current]{color:#0b2a20;border-color:#006644}
+nav{border-bottom:1px solid #cfe0d7}nav .w{display:flex;flex-wrap:wrap;gap:0 clamp(7px,2.2vw,24px)}nav a{color:#006644;font-weight:600;font-size:clamp(13.4px,4.2vw,16px);padding:14px 0 11px;text-decoration:none;border-bottom:3px solid transparent}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav [aria-current]{color:#0b2a20;border-color:#006644}
 h1{margin:56px 0 12px;font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:680;letter-spacing:-.03em}h2{margin:44px 0 8px;font-size:24px;line-height:1.25;font-weight:660;letter-spacing:-.015em}h3{margin:28px 0 8px;font-size:19px;line-height:1.3;font-weight:660}
 p,ul,ol{margin:0 0 14px}ul,ol{padding-left:22px}li{margin:0 0 6px}.d{color:#466257}main a{color:#006644;font-weight:600;text-underline-offset:3px}:focus-visible{outline:3px solid #006644;outline-offset:3px}header :focus-visible{outline-color:#abf5d1}
 code{font:500 .86em/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eaf3ee;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}td code{white-space:nowrap}
 .t{overflow-x:auto;margin:6px 0 20px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid #cfe0d7}th{font-weight:660;border-bottom-color:#006644}
-main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40px;color:#466257;font-size:15.5px;line-height:1.5}footer p{margin:0}
+main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40px;color:#466257;font-size:15.5px;line-height:1.5}footer p{margin:0}footer .l{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0 0 14px}footer a{color:#006644;font-weight:600;text-underline-offset:3px}
 </style>
 </head>
 <body>
 <header><div class="w"><a href="/assetsvault/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a></div></header>
-<nav aria-label="AssetsVault"><div class="w"><a href="/assetsvault/" aria-current="page">Guide</a><a href="/assetsvault/privacy/">Privacy</a><a href="/assetsvault/security/">Security</a><a href="/assetsvault/repair/">Repair</a><a href="/assetsvault/terms/">Terms</a></div></nav>
+<nav aria-label="AssetsVault"><div class="w"><a href="/assetsvault/" aria-current="page">Guide</a><a href="/assetsvault/privacy/">Privacy</a><a href="/assetsvault/security/">Security</a><a href="/assetsvault/support/">Support</a><a href="/assetsvault/repair/">Repair</a></div></nav>
 <main class="w">
 <h1>AssetsVault guide</h1>
 <p>AssetsVault brings back deleted Assets objects in Jira Service Management, and shows what changed between two dates. It links work items to their objects again, also after a move or a merge of sites. And it exports schemas and copies them to another schema or site.</p>
@@ -80,6 +80,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 </ul>
 <h2>Link work items after a move, a merge or an import</h2>
 <p>When a Jira site is moved, copied or merged, the objects can get new keys, and work items can lose them. The same happens when someone deletes objects and imports them again. AssetsVault finds these work items, shows what the lost objects were called, and looks for the ones of today.</p>
+<p>In the free trial, it changes up to 50 of these work items, so that you can look at them in Jira. The search and the list have no limit. The paid subscription, which starts after the trial, does the rest. If you can't wait that long, write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a>.</p>
 <ol>
 <li>Open <strong>Work items</strong>, choose <strong>They are here under a new key</strong>, and then <strong>Find work items</strong>. Nothing changes yet.</li>
 <li>The page lists every lost object: its old number, its old name if there is one, the work items that lost it, and the object of today.</li>
@@ -122,6 +123,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <li>On my test site, the search took less than a minute for 9,866 filled-in fields. Names alone gave a match for 156 of 426 lost objects. They stand for every lost link in 7,127 of 8,338 work items. At least 75 of these work items have a field whose filter keeps the new object out.</li>
 <li>It has run on a Cloud site that was copied, and not yet on one that came from Data Center. Start with a few objects there, and write to me if something looks wrong.</li>
 <li>More than 5,000 fields run as several jobs, one after the other. <strong>Download Audit CSV</strong> on the page gives you all of them in one file.</li>
+<li>Atlassian limits how many requests an app may make in an hour. On a very large site, AssetsVault can have to wait for that. The page then says until when, and goes on by itself. Keep the tab open.</li>
 <li>What the last part says about history, automation rules, emails and locked work items holds here too.</li>
 </ul>
 <h2>Export a schema</h2>
@@ -155,6 +157,7 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <ul>
 <li>Choose <strong>Capture Snapshot</strong> at any time, or let the app take one every day.</li>
 <li>Daily snapshots start by themselves, within a day of installing. They cover every schema the app can read. That is normally all of them, because Jira adds apps to your Jira Service Management users group.</li>
+<li>If Atlassian is down while a daily snapshot runs, the app tries again for up to six hours. The Snapshots tab warns you when the last one is more than two days old, or when no schema lets the app in. The log of each one is in the list of jobs in the Restore tab.</li>
 <li>If you closed a schema to that group, it gets no daily snapshot. To add it, open the schema in Assets, choose <strong>··· &gt; Schema settings &gt; Roles</strong>, and add AssetsVault under <strong>Object schema users</strong>, in the <strong>Apps</strong> column.</li>
 <li>Daily snapshots are kept for 14 days, then one per week up to 90 days. Snapshots you take yourself stay until you delete them. Once they hold 300,000 objects together, delete one before you take the next.</li>
 <li>In <strong>Compare</strong>, choose a schema and two of its snapshots. Very large reports list the first changes in full and always count all of them.</li>
@@ -180,11 +183,13 @@ main.w{padding-bottom:88px}footer{border-top:1px solid #cfe0d7;padding:26px 0 40
 <tr><td><code>REFERENCE_UPDATE_FAILED</code></td><td>Assets refused the links of one object</td><td>The message gives the reason. Add the link by hand</td></tr>
 <tr><td><code>UNRESOLVED_REFERENCE</code></td><td>A link points at an object outside the file</td><td>Export without a filter, or add the link by hand</td></tr>
 <tr><td><code>SNAPSHOT_NOT_FINISHED</code></td><td>The tab was closed before the snapshot was done, or the daily run broke off. What it had stored was deleted</td><td>Capture it again</td></tr>
+<tr><td><code>SNAPSHOT_POSTPONED</code></td><td>Something is in the way of the daily snapshot right now</td><td>Nothing. The app tries again by itself</td></tr>
+<tr><td><code>SNAPSHOT_FAILED</code> or <code>SCHEDULED_SNAPSHOT_FAILED</code></td><td>A daily snapshot was not taken</td><td>The message gives the reason. The next one follows a day later. Until then, capture one by hand</td></tr>
 <tr><td><code>SCHEDULED_SNAPSHOT_NO_ACCESS</code></td><td>The daily snapshot could not run</td><td>Add AssetsVault under Schema settings &gt; Roles &gt; Object schema users &gt; Apps</td></tr>
 </tbody></table></div>
 <h2>Support</h2>
 <p>Write to <a href="mailto:hello@jamalbadran.com">hello@jamalbadran.com</a>. Please include the job's Audit CSV. You'll get an answer within 2 business days.</p>
 </main>
-<footer><div class="w"><p>Made by Jamal Badran. AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian.</p></div></footer>
+<footer><div class="w"><p class="l"><a href="/assetsvault/terms/">Terms of use</a><a href="/assetsvault/dpa/">Data processing agreement</a></p><p>Made by Jamal Badran. AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian.</p></div></footer>
 </body>
 </html>

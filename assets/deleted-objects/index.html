@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restore deleted objects in Jira Assets: a real test</title>
+<meta name="description" content="Jira Assets has no recycle bin. I deleted one supplier on a test site, and 1,050 laptops lost theirs. What breaks, what comes back, what to do first.">
+<link rel="canonical" href="https://jamalbadran.com/assets/deleted-objects/">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBc3NldHNWYXVsdCBBcHAgSWNvbiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImF2LWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMDY2NDQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDA4NzVBIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEwOCIgZmlsbD0idXJsKCNhdi1iZykiLz4KICA8IS0tIFNoaWVsZCBWYXVsdCAtLT4KICA8cGF0aCBkPSJNMjU2IDg0IEwzOTQgMTM2IFYyNTQgQzM5NCAzNDIgMzMyIDQwNiAyNTYgNDM0IEMxODAgNDA2IDExOCAzNDIgMTE4IDI1NCBWMTM2IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPCEtLSBDb25uZWN0ZWQgQ01EQiBHcmFwaCBOb2RlcyAtLT4KICA8bGluZSB4MT0iMjU2IiB5MT0iMTg0IiB4Mj0iMTkwIiB5Mj0iMjkyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIyNTYiIHkxPSIxODQiIHgyPSIzMjIiIHkyPSIyOTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjE5MCIgeTE9IjI5MiIgeDI9IjMyMiIgeTI9IjI5MiIgc3Ryb2tlPSIjQUJGNUQxIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjI4IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMjkyIiByPSIyNCIgZmlsbD0iI0FCRjVEMSIvPgogIDxjaXJjbGUgY3g9IjMyMiIgY3k9IjI5MiIgcj0iMjQiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjEwIiBmaWxsPSIjMDA2NjQ0Ii8+Cjwvc3ZnPgo=">
+<meta name="theme-color" content="#06281d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I deleted one supplier in Jira Assets, and 1,050 laptops lost theirs">
+<meta property="og:description" content="Jira Assets has no recycle bin. I deleted one supplier on a test site, and 1,050 laptops lost theirs. What breaks, what comes back, what to do first.">
+<meta property="og:url" content="https://jamalbadran.com/assets/deleted-objects/">
+<meta property="og:image" content="https://jamalbadran.com/assets/deleted-objects/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A list of laptops whose supplier field went blank after one supplier was deleted">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I deleted one supplier in Jira Assets, and 1,050 laptops lost theirs", "description": "Jira Assets has no recycle bin. I deleted one supplier on a test site, and 1,050 laptops lost theirs. What breaks, what comes back, what to do first.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Person", "name": "Jamal Badran", "url": "https://jamalbadran.com/"}, "mainEntityOfPage": "https://jamalbadran.com/assets/deleted-objects/", "image": "https://jamalbadran.com/assets/deleted-objects/share.png"}</script>
+<style>
+@font-face{font-family:Schibsted;font-weight:400 900;font-display:swap;src:url(/assets/schibsted.woff2) format("woff2")}
+:root{--night:#06281d;--green:#006644;--mint:#abf5d1;--pale:#dcf5e8;--paper:#f6fbf8;--ink:#06251b;--soft:#466257;--mist:#a8cdbc;--rule:#cfe0d7;--lost:#ab5703}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.6 Schibsted,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,ol,figure,table,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:620;letter-spacing:-.028em;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}.hero :focus-visible,.last :focus-visible,footer :focus-visible{outline-color:var(--mint)}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.w{max-width:1200px;margin:0 auto;padding:0 40px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:0;border-radius:27px;background:var(--mint);color:var(--ink);font-weight:660;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s}.btn:hover{background:#d2fbe6}
+
+/* the test, told and shown */
+.hero{background:radial-gradient(900px 620px at 74% 58%,#12684a 0,rgba(18,104,74,0) 70%),linear-gradient(180deg,#06281d,#0a4530);color:#fff}
+nav{display:flex;align-items:center;gap:34px;padding:24px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:660;font-size:21px;letter-spacing:-.012em;margin-right:auto;text-decoration:none}.brand svg{width:38px;height:38px;display:block}
+nav a:not(.btn):not(.brand){text-decoration:none;font-weight:540;font-size:17px;color:#d6eee2}nav a:not(.btn):not(.brand):hover{color:#fff;text-decoration:underline}nav .btn{min-height:46px;padding:8px 20px;font-size:17px;white-space:nowrap}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:0 72px;align-items:center;padding:64px 0 92px}
+h1{font-size:clamp(40px,4.9vw,64px);line-height:1.02;letter-spacing:-.036em}
+.top p.lead{margin-top:26px;font-size:21px;line-height:1.5;color:#cfe8dc;max-width:27em}.lead a{color:#fff;font-weight:600}
+
+.sheet{background:#fafffc;color:var(--ink);border-radius:18px;box-shadow:0 44px 90px -30px rgba(2,32,22,.6);overflow:hidden}
+.sup{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 16px;padding:22px 26px 20px;background:var(--pale)}
+.sup b{font-weight:660;font-size:22px;letter-spacing:-.014em}.sup span{font-size:17px;color:#2c4a3e}.sup small{grid-column:1/-1;font-size:16px;color:#2c4a3e}
+.gone .sup{background:#fff0d6}.gone .sup b{text-decoration:line-through;text-decoration-thickness:2px}.gone .sup b,.gone .sup span,.gone .sup small{color:#6b3702}
+.rows{position:relative;padding:10px 26px 0;height:326px;overflow:hidden}.rows::after{content:"";position:absolute;inset:auto 0 0;height:96px;background:linear-gradient(rgba(250,255,252,0),#fafffc 86%)}
+.rows table{width:100%;border-collapse:collapse;font-size:17px}.rows thead th{padding:9px 0;color:var(--soft);font-weight:500}.rows th,.rows td{text-align:left;width:50%;padding:7px 0;border-bottom:1px solid #dfe8e3;font-weight:400;height:40px;line-height:1.4}
+.v{display:inline-block;min-width:104px;padding:1px 10px;margin-left:-10px;border-radius:7px;transition:color .25s calc(var(--d)*45ms),background-color .25s calc(var(--d)*45ms),box-shadow .25s calc(var(--d)*45ms)}
+.gone .v{color:transparent;background:#fff6e8;box-shadow:inset 0 0 0 1.5px #d99a55}
+.back .v{background:var(--pale)}
+.tell{display:flex;align-items:baseline;gap:10px;padding:0 26px 18px;font-size:17px;color:var(--soft)}.tell output{font-weight:640;font-size:30px;letter-spacing:-.024em;color:var(--ink)}
+.gone .tell output{color:var(--lost)}
+.seg{display:flex;gap:4px;margin:0 20px 20px;padding:5px;border-radius:30px;background:var(--night)}.seg label{flex:1;cursor:pointer}.seg span{display:grid;place-items:center;min-height:44px;padding:4px 8px;border-radius:25px;font-weight:600;font-size:16.5px;color:#d6eee2;text-align:center;line-height:1.2}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}.seg input:checked+span{background:var(--mint);color:var(--ink)}.seg input:focus-visible+span{outline:3px solid var(--mint);outline-offset:4px}
+figcaption{margin-top:16px;font-size:16px;line-height:1.45;color:#b9dacb}
+
+/* the questions on the left, the answers on the right */
+main{padding:28px 0 104px}
+.qa{display:grid;grid-template-columns:minmax(0,356px) minmax(0,680px);justify-content:space-between;gap:0 60px;padding:62px 0 58px;border-top:1px solid var(--rule)}.qa:first-child{border-top:0}
+h2{font-size:31px;line-height:1.14}.qa p+p,.qa p+ol,.qa ol+p,.qa ul+p{margin-top:18px}.qa a{color:var(--green);font-weight:600}
+.qa ol,.qa ul{padding-left:1.35em}.qa li+li{margin-top:16px}.qa li::marker{color:var(--green);font-weight:660}
+.note{margin-top:12px;padding-top:30px;border-top:1px solid var(--rule);font-size:16.5px;line-height:1.55;color:var(--soft)}
+
+.last{padding:104px 0 100px;background:radial-gradient(900px 520px at 50% 120%,#17805b 0,rgba(23,128,91,0) 70%),#06281d;color:#fff}
+.last .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:0 72px;align-items:center}.last h2{font-size:clamp(33px,3.8vw,46px);line-height:1.06;letter-spacing:-.034em}.last p{margin-top:18px;font-size:19.5px;line-height:1.5;color:#cfe8dc}
+.f{display:flex;gap:6px;padding:5px;border-radius:32px;background:#fff}.f:focus-within{outline:3px solid var(--mint);outline-offset:3px}.f input{flex:1;min-width:0;min-height:50px;padding:8px 20px;border:0;background:none;color:var(--ink)}.f input:focus{outline:none}.f input::placeholder{color:#5f776c}.f .btn{min-height:50px}
+.hp{position:absolute;left:-9999px}.last .said{margin-top:14px;font-weight:600;color:var(--mint)}.last .promise{margin-top:14px;font-size:16px;line-height:1.45;color:var(--mist)}
+footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px;font-size:16px;line-height:1.5}footer .brand{color:#fff;margin:0}footer p{max-width:36em}
+
+@media (max-width:1060px){nav a:not(.btn):not(.brand){display:none}.top{grid-template-columns:minmax(0,1fr);gap:48px;padding:44px 0 72px}figure{max-width:560px}.qa{grid-template-columns:minmax(0,1fr);gap:18px;padding:46px 0 44px}.qa>div{max-width:680px}.last .w{grid-template-columns:minmax(0,1fr);gap:34px}.last form{max-width:560px}}
+@media (max-width:760px){body{font-size:18px}.w{padding:0 20px}nav{padding:16px 0;gap:12px}.brand{font-size:19px;gap:10px}main{padding:8px 0 64px}h2{font-size:27px}.top{gap:36px;padding:30px 0 56px}.top p.lead{font-size:19px;margin-top:20px}.sup{padding:18px 18px 16px}.rows{padding:8px 18px 0}.tell{padding:0 18px 16px}.seg{margin:0 12px 12px}.seg span{font-size:15.5px;padding:4px 4px}.last{padding:72px 0}.f{flex-direction:column;border-radius:18px;padding:6px}.f .btn{border-radius:13px}}
+@media (max-width:389px){nav .btn{padding:8px 14px;font-size:15px}.brand{font-size:17px;gap:8px}.brand svg{width:32px;height:32px}.seg span{font-size:14.5px}}
+@media (max-width:339px){nav{gap:8px}nav .btn{padding:8px 11px;font-size:14px}.brand{font-size:16px;gap:7px}.brand svg{width:28px;height:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <nav aria-label="Main"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><a href="/assets/migration-check/">After a migration</a><a href="/assetsvault/repair/">Repair the tickets</a><a class="btn" href="/assets/#check">Count my tickets</a></nav>
+ <div class="top">
+  <div>
+   <h1>I deleted one supplier in Jira Assets, and 1,050 laptops lost theirs</h1>
+   <p class="lead">It was a test, on a site of my own. If it has just happened on yours, go straight to <a href="#first-hour">the first hour</a>.</p>
+  </div>
+  <figure>
+   <div class="sheet" id="sheet">
+    <div class="sup"><b>ACME Ltd</b><span id="key">AVTB-952</span><small id="sn">One of three suppliers in the list</small></div>
+    <div class="rows"><table><thead><tr><th scope="col">Laptop</th><th scope="col">Vendor</th></tr></thead><tbody><tr><th scope="row">AVTB-953</th><td><span class="v" style="--d:0">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-954</th><td><span class="v" style="--d:1">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-956</th><td><span class="v" style="--d:2">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-957</th><td><span class="v" style="--d:3">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-958</th><td><span class="v" style="--d:4">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-959</th><td><span class="v" style="--d:5">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-961</th><td><span class="v" style="--d:6">ACME Ltd</span></td></tr><tr><th scope="row">AVTB-962</th><td><span class="v" style="--d:7">ACME Ltd</span></td></tr></tbody></table></div>
+    <div class="tell" role="status"><output id="n">1,050</output> laptops show their supplier</div>
+    <fieldset class="seg"><legend class="sr">Show the list</legend><label><input type="radio" name="s" value="0" checked><span>Before</span></label><label><input type="radio" name="s" value="1"><span>Deleted</span></label><label><input type="radio" name="s" value="2"><span>Restored</span></label></fieldset>
+   </div>
+   <figcaption>The first rows of the list on my test site. The supplier went at the top, and the column below it went blank.</figcaption>
+  </figure>
+ </div>
+</div></header>
+
+<main><div class="w">
+ <section class="qa"><h2>What broke</h2><div>
+  <p>The schema on my test site holds 1,055 objects. I deleted three of them: a supplier called ACME Ltd and two laptops. In the list, ACME was one row like any other. But all 1,050 laptops that were left named it as their vendor, and Assets emptied that field on every one of them. On a real site, that's when nobody can say anymore which laptops came from whom, or who to call about a warranty.</p>
+  <p>Tickets go the same way. When a ticket is linked to an object and someone deletes the object, the field on the ticket goes blank. The ticket's history doesn't mention it.</p>
+  <p>The missing row is the small part. The work is in everything that pointed to it.</p>
+ </div></section>
+
+ <section class="qa"><h2>Is there a recycle bin in Jira Assets?</h2><div>
+  <p>No, and there's no undo either. People have been asking Atlassian for one since May 2022. When I looked in December 2026, <a href="https://jira.atlassian.com/browse/JSDCLOUD-11328">the request</a> had 236 votes and 315 support cases linked to it, and it was still open.</p>
+ </div></section>
+
+ <section class="qa"><h2>Can't I just create the object again?</h2><div>
+  <p>You can, and for a single printer it's the quickest way. But the new object gets a new key, and nothing that pointed to the old one points to the new one. You'd set every link again yourself, first in the other objects and then in the tickets.</p>
+  <p>In my test that was 1,056 links between objects. At one minute each, it's more than 17 hours.</p>
+ </div></section>
+
+ <section class="qa" id="first-hour"><h2>The first hour</h2><div>
+  <ol>
+   <li><strong>Pause the scheduled imports into that schema.</strong> They keep changing objects while you're trying to see what's missing.</li>
+   <li><strong>Don't create anything again yet.</strong> If objects exist twice later, someone has to sort them out by hand.</li>
+   <li><strong>Find out who deleted what, and when.</strong> You need the date, because every copy you use has to be older.</li>
+   <li><strong>Look for a copy from before.</strong> An Excel or CSV export, a backup app, or a test site that was copied from this one. The values of a deleted object can only come from there.</li>
+   <li><strong>Count the tickets.</strong> <a href="/assets/#check">This page</a> writes the Jira search for you. It only reads, and there's nothing to install.</li>
+  </ol>
+ </div></section>
+
+ <section class="qa"><h2>What you can get back</h2><div>
+  <p><strong>With a copy from before, almost everything.</strong> I used the snapshot that my own app, AssetsVault, had taken that morning. It listed exactly the three objects and brought them back with their 1,056 links, in about two and a half minutes. Then I compared all 1,055 objects, value by value. Only the keys were different: the three have new ones.</p>
+  <p><strong>Without a copy, the values are gone.</strong> The tickets can often still be saved. <a href="/assets/">The free scan</a> finds the ones that lost an object, and says what it was called. On my test site, 8,340 tickets had lost theirs when the site was copied, and the scan could put a name to 97% of the links. Yours may be lower.</p>
+ </div></section>
+
+ <section class="qa"><h2>Before the next one</h2><div>
+  <ul>
+   <li>Export every schema on a fixed day, or let an app take a snapshot every night.</li>
+   <li>Open an object before you delete it, and look at its references and its tickets. A supplier or a location can have a thousand.</li>
+   <li>Check who may delete. Most people who open a schema only need to read it.</li>
+  </ul>
+ </div></section>
+
+ <p class="note">The test ran on 30 December 2026, on a Jira Service Management Cloud site with made-up data. I make AssetsVault, so test it yourself with one object you don't need. Written by Jamal Badran, 31 December 2026.</p>
+</div></main>
+
+<section class="last"><div class="w">
+ <div><h2>A snapshot every night, for the next time</h2><p>AssetsVault is the app I used in this test. It isn't on the Atlassian Marketplace yet. Leave your email, and I'll write to you when it is.</p></div>
+ <form id="form" novalidate><label class="sr" for="e">Work email</label><div class="f"><input type="email" id="e" name="email" autocomplete="email" placeholder="you@company.com" required><button class="btn" type="submit">Tell me</button></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="said" role="status" hidden></p><p class="promise">You'll only hear from me about this tool. Reply "stop" and I'll delete your address.</p></form>
+</div></section>
+
+<footer><div class="w"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg2)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><p>AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian. <a href="/assets/privacy/">Privacy</a></p></div></footer>
+
+<script>
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbzP5AhnAVfrNn12XD1T1laJeMgO8rWZfNqHBPfe9c6JskoXX_5tmq4MH16lGr0nGdA/exec"; // Google Apps Script, see form.gs
+const box = document.getElementById("sheet"), still = matchMedia("(prefers-reduced-motion:reduce)").matches, set = (id, t) => { document.getElementById(id).textContent = t };
+const states = [
+  { c: "", n: 1050, key: "AVTB-952", note: "One of three suppliers in the list" },
+  { c: "gone", n: 0, key: "deleted", note: "One row less in the list" },
+  { c: "back", n: 1050, key: "AVTB-3069", note: "Back after two and a half minutes, with a new key" }];
+let now = 1050, run = 0;
+const count = to => { const from = now, t0 = performance.now(), me = ++run; if (still) { now = to; set("n", to.toLocaleString("en-US")); return }
+  const step = t => { if (me !== run) return; const k = Math.min(1, (t - t0) / 600); now = Math.round(from + (to - from) * k); set("n", now.toLocaleString("en-US")); if (k < 1) requestAnimationFrame(step) }; requestAnimationFrame(step) };
+const show = i => { const s = states[i]; box.className = "sheet " + s.c; set("key", s.key); set("sn", s.note); count(s.n) };
+const radios = [...document.querySelectorAll("input[name=s]")]; let touched = false;
+radios.forEach(r => r.addEventListener("change", () => { touched = true; show(+r.value) }));
+/* once, by itself: the moment the page is about */
+if (!still) setTimeout(() => { if (!touched) { radios[1].checked = true; show(1) } }, 1800);
+
+document.getElementById("form").addEventListener("submit", async ev => {
+  ev.preventDefault(); const F = ev.target, e = document.getElementById("e"), out = F.querySelector(".said"); out.hidden = false;
+  if (!e.checkValidity()) { out.textContent = "Enter a full email address, like you@company.com."; e.focus(); return }
+  const d = new FormData(F); d.set("field", "(deleted objects page)"); d.set("tickets", ""); out.textContent = "Sending";
+  try { const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(d) }); const j = await r.json(); if (!j.ok) throw 0; F.querySelector(".f").hidden = true; out.textContent = "Thank you. I'll write to " + e.value + " when it's there." }
+  catch { out.textContent = "Your email wasn't saved. Try again, or write to hello@jamalbadran.com." }
+});
+</script>
+</body>
+</html>
