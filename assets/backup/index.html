@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jira Assets backup: 5 ways, and what each brings back</title>
+<meta name="description" content="Jira's own backup leaves Assets out, and Atlassian's paid one can't bring back a single object. Five ways compared, checked in December 2026.">
+<link rel="canonical" href="https://jamalbadran.com/assets/backup/">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBc3NldHNWYXVsdCBBcHAgSWNvbiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImF2LWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMDY2NDQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDA4NzVBIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEwOCIgZmlsbD0idXJsKCNhdi1iZykiLz4KICA8IS0tIFNoaWVsZCBWYXVsdCAtLT4KICA8cGF0aCBkPSJNMjU2IDg0IEwzOTQgMTM2IFYyNTQgQzM5NCAzNDIgMzMyIDQwNiAyNTYgNDM0IEMxODAgNDA2IDExOCAzNDIgMTE4IDI1NCBWMTM2IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPCEtLSBDb25uZWN0ZWQgQ01EQiBHcmFwaCBOb2RlcyAtLT4KICA8bGluZSB4MT0iMjU2IiB5MT0iMTg0IiB4Mj0iMTkwIiB5Mj0iMjkyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIyNTYiIHkxPSIxODQiIHgyPSIzMjIiIHkyPSIyOTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjE5MCIgeTE9IjI5MiIgeDI9IjMyMiIgeTI9IjI5MiIgc3Ryb2tlPSIjQUJGNUQxIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjI4IiBmaWxsPSIjRkZGRkZGIi8+CiAgPGNpcmNsZSBjeD0iMTkwIiBjeT0iMjkyIiByPSIyNCIgZmlsbD0iI0FCRjVEMSIvPgogIDxjaXJjbGUgY3g9IjMyMiIgY3k9IjI5MiIgcj0iMjQiIGZpbGw9IiNGRkZGRkYiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIxODQiIHI9IjEwIiBmaWxsPSIjMDA2NjQ0Ii8+Cjwvc3ZnPgo=">
+<meta name="theme-color" content="#06281d">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Five ways to back up Jira Assets, and what each one brings back">
+<meta property="og:description" content="Jira's own backup leaves Assets out, and Atlassian's paid one can't bring back a single object. Five ways compared, checked in December 2026.">
+<meta property="og:url" content="https://jamalbadran.com/assets/backup/">
+<meta property="og:image" content="https://jamalbadran.com/assets/backup/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five ways to back up Jira Assets, each marked with whether it brings back a deleted supplier">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Five ways to back up Jira Assets, and what each one brings back", "description": "Jira's own backup leaves Assets out, and Atlassian's paid one can't bring back a single object. Five ways compared, checked in December 2026.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Person", "name": "Jamal Badran", "url": "https://jamalbadran.com/"}, "mainEntityOfPage": "https://jamalbadran.com/assets/backup/", "image": "https://jamalbadran.com/assets/backup/share.png"}</script>
+<style>
+@font-face{font-family:Schibsted;font-weight:400 900;font-display:swap;src:url(/assets/schibsted.woff2) format("woff2")}
+:root{--night:#06281d;--green:#006644;--mint:#abf5d1;--pale:#dcf5e8;--paper:#f6fbf8;--ink:#06251b;--soft:#466257;--mist:#a8cdbc;--rule:#cfe0d7;--lost:#ab5703}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.6 Schibsted,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,ol,figure,table,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:620;letter-spacing:-.028em;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}.hero :focus-visible,.last :focus-visible,footer :focus-visible{outline-color:var(--mint)}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.w{max-width:1200px;margin:0 auto;padding:0 40px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 26px;border:0;border-radius:27px;background:var(--mint);color:var(--ink);font-weight:660;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s}.btn:hover{background:#d2fbe6}
+
+/* the test, told and shown */
+.hero{background:radial-gradient(900px 620px at 74% 58%,#12684a 0,rgba(18,104,74,0) 70%),linear-gradient(180deg,#06281d,#0a4530);color:#fff}
+nav{display:flex;align-items:center;gap:34px;padding:24px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:660;font-size:21px;letter-spacing:-.012em;margin-right:auto;text-decoration:none}.brand svg{width:38px;height:38px;display:block}
+nav a:not(.btn):not(.brand){text-decoration:none;font-weight:540;font-size:17px;color:#d6eee2}nav a:not(.btn):not(.brand):hover{color:#fff;text-decoration:underline}nav .btn{min-height:46px;padding:8px 20px;font-size:17px;white-space:nowrap}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:0 72px;align-items:center;padding:64px 0 92px}
+h1{font-size:clamp(40px,4.9vw,64px);line-height:1.02;letter-spacing:-.036em}
+.top p.lead{margin-top:26px;font-size:21px;line-height:1.5;color:#cfe8dc;max-width:27em}.lead a{color:#fff;font-weight:600}
+
+.sheet{background:#fafffc;color:var(--ink);border-radius:18px;box-shadow:0 44px 90px -30px rgba(2,32,22,.6);overflow:hidden}
+.sup{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 16px;padding:22px 26px 20px;background:var(--pale)}
+.sup b{font-weight:660;font-size:22px;letter-spacing:-.014em}.sup span{font-size:17px;color:#2c4a3e}.sup small{grid-column:1/-1;font-size:16px;color:#2c4a3e}
+.gone .sup{background:#fff0d6}.gone .sup b{text-decoration:line-through;text-decoration-thickness:2px}.gone .sup b,.gone .sup span,.gone .sup small{color:#6b3702}
+.rows{position:relative;padding:10px 26px 0;height:326px;overflow:hidden}.rows::after{content:"";position:absolute;inset:auto 0 0;height:96px;background:linear-gradient(rgba(250,255,252,0),#fafffc 86%)}
+.rows table{width:100%;border-collapse:collapse;font-size:17px}.rows thead th{padding:9px 0;color:var(--soft);font-weight:500}.rows th,.rows td{text-align:left;width:50%;padding:7px 0;border-bottom:1px solid #dfe8e3;font-weight:400;height:40px;line-height:1.4}
+.v{display:inline-block;min-width:104px;padding:1px 10px;margin-left:-10px;border-radius:7px;transition:color .25s calc(var(--d)*45ms),background-color .25s calc(var(--d)*45ms),box-shadow .25s calc(var(--d)*45ms)}
+.gone .v{color:transparent;background:#fff6e8;box-shadow:inset 0 0 0 1.5px #d99a55}
+.back .v{background:var(--pale)}
+.tell{display:flex;align-items:baseline;gap:10px;padding:0 26px 18px;font-size:17px;color:var(--soft)}.tell output{font-weight:640;font-size:30px;letter-spacing:-.024em;color:var(--ink)}
+.gone .tell output{color:var(--lost)}
+.seg{display:flex;gap:4px;margin:0 20px 20px;padding:5px;border-radius:30px;background:var(--night)}.seg label{flex:1;cursor:pointer}.seg span{display:grid;place-items:center;min-height:44px;padding:4px 8px;border-radius:25px;font-weight:600;font-size:16.5px;color:#d6eee2;text-align:center;line-height:1.2}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}.seg input:checked+span{background:var(--mint);color:var(--ink)}.seg input:focus-visible+span{outline:3px solid var(--mint);outline-offset:4px}
+figcaption{margin-top:16px;font-size:16px;line-height:1.45;color:#b9dacb}
+
+/* the questions on the left, the answers on the right */
+main{padding:28px 0 104px}
+.qa{display:grid;grid-template-columns:minmax(0,356px) minmax(0,680px);justify-content:space-between;gap:0 60px;padding:62px 0 58px;border-top:1px solid var(--rule)}.qa:first-child{border-top:0}
+h2{font-size:31px;line-height:1.14}.qa p+p,.qa p+ol,.qa ol+p,.qa ul+p{margin-top:18px}.qa a{color:var(--green);font-weight:600}
+.qa ol,.qa ul{padding-left:1.35em}.qa li+li{margin-top:16px}.qa li::marker{color:var(--green);font-weight:660}
+.note{margin-top:12px;padding-top:30px;border-top:1px solid var(--rule);font-size:16.5px;line-height:1.55;color:var(--soft)}
+
+.last{padding:104px 0 100px;background:radial-gradient(900px 520px at 50% 120%,#17805b 0,rgba(23,128,91,0) 70%),#06281d;color:#fff}
+.last .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:0 72px;align-items:center}.last h2{font-size:clamp(33px,3.8vw,46px);line-height:1.06;letter-spacing:-.034em}.last p{margin-top:18px;font-size:19.5px;line-height:1.5;color:#cfe8dc}
+.f{display:flex;gap:6px;padding:5px;border-radius:32px;background:#fff}.f:focus-within{outline:3px solid var(--mint);outline-offset:3px}.f input{flex:1;min-width:0;min-height:50px;padding:8px 20px;border:0;background:none;color:var(--ink)}.f input:focus{outline:none}.f input::placeholder{color:#5f776c}.f .btn{min-height:50px}
+.hp{position:absolute;left:-9999px}.last .said{margin-top:14px;font-weight:600;color:var(--mint)}.last .promise{margin-top:14px;font-size:16px;line-height:1.45;color:var(--mist)}
+footer{background:#041d15;color:var(--mist)}footer .w{padding-top:34px;padding-bottom:36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px;font-size:16px;line-height:1.5}footer .brand{color:#fff;margin:0}footer p{max-width:36em}
+
+@media (max-width:1060px){nav a:not(.btn):not(.brand){display:none}.top{grid-template-columns:minmax(0,1fr);gap:48px;padding:44px 0 72px}figure{max-width:560px}.qa{grid-template-columns:minmax(0,1fr);gap:18px;padding:46px 0 44px}.qa>div{max-width:680px}.last .w{grid-template-columns:minmax(0,1fr);gap:34px}.last form{max-width:560px}}
+@media (max-width:760px){body{font-size:18px}.w{padding:0 20px}nav{padding:16px 0;gap:12px}.brand{font-size:19px;gap:10px}main{padding:8px 0 64px}h2{font-size:27px}.top{gap:36px;padding:30px 0 56px}.top p.lead{font-size:19px;margin-top:20px}.sup{padding:18px 18px 16px}.rows{padding:8px 18px 0}.tell{padding:0 18px 16px}.seg{margin:0 12px 12px}.seg span{font-size:15.5px;padding:4px 4px}.last{padding:72px 0}.f{flex-direction:column;border-radius:18px;padding:6px}.f .btn{border-radius:13px}}
+@media (max-width:389px){nav .btn{padding:8px 14px;font-size:15px}.brand{font-size:17px;gap:8px}.brand svg{width:32px;height:32px}.seg span{font-size:14.5px}}
+@media (max-width:339px){nav{gap:8px}nav .btn{padding:8px 11px;font-size:14px}.brand{font-size:16px;gap:7px}.brand svg{width:28px;height:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.qa p+ul{margin-top:18px}
+/* what did you lose, and which of the five helps */
+.ask{padding:22px 26px 0;font-weight:660;font-size:22px;letter-spacing:-.014em}
+.pick .seg{margin:14px 20px 8px}
+.ways{width:100%;table-layout:fixed;border-collapse:collapse;font-size:17.5px}.ways .c2{width:154px}.ways tr+tr>*{border-top:1px solid #dfe8e3}.ways th{text-align:left;font-weight:500;padding:13px 12px 13px 26px;line-height:1.3}.ways td{text-align:right;padding:10px 22px 10px 0;white-space:nowrap}
+.k{display:inline-block;padding:4px 13px;border-radius:8px;font-weight:620;font-size:16.5px;line-height:1.35;transition:background-color .2s,color .2s}
+.k.y{background:#abf5d1;color:#06251b}.k.s{background:#fff0d6;color:#6b3702}.k.n{background:#e9efec;color:#466257}
+.why{min-height:80px;padding:14px 26px 20px;border-top:1px solid #dfe8e3;font-size:17px;line-height:1.45;color:#466257}
+@media (max-width:760px){.ask{padding:18px 18px 0}.pick .seg{margin:12px 12px 6px}.ways{font-size:16.5px}.ways th{padding-left:18px}.ways td{padding-right:14px}.ways .c2{width:138px}.why{padding:14px 18px 18px;min-height:131px}}
+@media (max-width:339px){.ways .c2{width:122px}.why{min-height:156px}.k{padding:4px 9px;font-size:15.5px}.pick .seg span{font-size:13.5px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <nav aria-label="Main"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><a href="/assets/migration-check/">After a migration</a><a href="/assetsvault/repair/">Repair the tickets</a><a class="btn" href="/assets/#check">Count my tickets</a></nav>
+ <div class="top">
+  <div>
+   <h1>Five ways to back up Jira Assets, and what each one brings back</h1>
+   <p class="lead">In February 2026, Atlassian closed the request for an Assets backup as fixed. What they built is for losing a whole site. When someone deletes one object by mistake, you need something else. If that has just happened, start with <a href="/assets/deleted-objects/#first-hour">the first hour</a>.</p>
+  </div>
+  <figure>
+   <div class="sheet pick">
+    <p class="ask" id="ask">What did you lose?</p>
+    <fieldset class="seg" aria-labelledby="ask"><label><input type="radio" name="s" value="0" checked><span>One laptop</span></label><label><input type="radio" name="s" value="1"><span>A supplier</span></label><label><input type="radio" name="s" value="2"><span>Whole site</span></label></fieldset>
+    <table class="ways"><colgroup><col><col class="c2"></colgroup><thead class="sr"><tr><th scope="col">Backup</th><th scope="col">Does it come back?</th></tr></thead><tbody><tr><th scope="row">Backup manager in Jira</th><td><span class="k n">No</span></td></tr><tr><th scope="row">Atlassian Backup and Restore</th><td><span class="k s">By hand</span></td></tr><tr><th scope="row">CSV export</th><td><span class="k s">By hand</span></td></tr><tr><th scope="row">Your own script</th><td><span class="k s">Depends</span></td></tr><tr><th scope="row">Snapshot app</th><td><span class="k y">Yes</span></td></tr></tbody></table>
+    <p class="why" id="why" role="status">Nothing pointed to it, so this is the easy case. All you need is its old values.</p>
+   </div>
+  </figure>
+ </div>
+</div></header>
+
+<main><div class="w">
+ <section class="qa"><h2>What changed in 2026</h2><div>
+  <p>People had been asking Atlassian for an Assets backup since May 2021, and <a href="https://jira.atlassian.com/browse/JSDCLOUD-10030">the request</a> ended up with 843 votes. In February 2026 it was closed as fixed, because Assets became part of a product called Atlassian Backup and Restore. Older answers in the Community that say Assets can't be backed up at all are out of date.</p>
+  <p>It's a paid add-on, for Premium and Enterprise sites that pay by the year. <a href="https://www.atlassian.com/platform/infrastructure/backup/pricing">Atlassian's own estimate</a> for Jira and Jira Service Management is $7,000 a year for 1,000 users. Under the request, several customers wrote that they won't buy it. One will go on exporting by hand.</p>
+ </div></section>
+
+ <section class="qa"><h2>1. The backup manager in Jira</h2><div>
+  <p>This is the one in the Jira settings, under System. It packs your tickets into a zip file. Assets is on Atlassian's list of <a href="https://support.atlassian.com/jira-cloud-administration/docs/export-issues/">data that can't be exported</a>, so there isn't a single laptop in that file. If it's the only backup you have, your Assets aren't backed up.</p>
+ </div></section>
+
+ <section class="qa"><h2>2. Atlassian Backup and Restore</h2><div>
+  <p>It runs every day or every week and keeps each backup for 30 days. It's made for the day you lose a site, and for that it's the right tool.</p>
+  <p>It wasn't made for one deleted supplier. <a href="https://support.atlassian.com/organization-administration/docs/restore-product-data-from-a-backup/">A restore</a> only goes into an app that's empty, without any schemas in it, and <a href="https://support.atlassian.com/organization-administration/docs/backup-and-restore-frequently-asked-questions/">you can't pick single objects</a>. So you'd restore everything into an empty sandbox, look the supplier up there, and put it back on the real site by hand.</p>
+  <p>Check one thing before you count on it. On a Premium plan, if your organization uses units, a restore leaves Assets out unless you go through Atlassian's support.</p>
+ </div></section>
+
+ <section class="qa"><h2>3. A CSV export</h2><div>
+  <p>It costs nothing, and it's far better than having no copy. You export one object type at a time, from the list view. Atlassian offers <a href="https://support.atlassian.com/assets/docs/export-objects/">two formats</a>, and for a backup you want <strong>Data consistent</strong>. It keeps the keys of linked objects and the account IDs of people. The other one, User friendly, only writes their names.</p>
+  <p>The catch comes when you need it. A supplier that you import again gets a new key, and the laptops in your file still name the old one. So you change the key in the laptop file first, and then import the laptops as well.</p>
+ </div></section>
+
+ <section class="qa"><h2>4. Your own script</h2><div>
+  <p>Objects can be read through Atlassian's API, so a script can save them every night. One customer wrote under the request that their company built exactly that. Another uses <a href="https://github.com/Rudy-Tmc/backupAndRestoreAssetsCloud">a free script from GitHub</a>, and says to bring its API calls up to date first.</p>
+  <p>Reading is the easy half. To put a supplier back, the script has to create it, remember its new key, and write that key into every laptop that had the old one. Then there are the tickets: the author of the GitHub script says openly that you link those again yourself. And somebody has to look after a script for as long as you rely on it.</p>
+ </div></section>
+
+ <section class="qa"><h2>5. An app that takes snapshots</h2><div>
+  <p>I make one of these, so read this part with that in mind. Whichever app you look at, ask four things before you pay:</p>
+  <ul>
+   <li>Can it bring back one object, or only a whole schema?</li>
+   <li>Do the other objects get their links back? When I deleted one supplier on a test site, <a href="/assets/deleted-objects/">1,050 laptops lost theirs</a>.</li>
+   <li>Do the tickets get theirs back too?</li>
+   <li>Where is the copy kept, and for how long?</li>
+  </ul>
+  <p>My app, AssetsVault, does the first three. It keeps the snapshots inside your Atlassian site, daily ones for 14 days and weekly ones up to 90. So your data stays where it is, but the snapshots are gone if the whole site is gone. It doesn't bring back attachments, avatars, comments or an object's history, and what it brings back has a new key.</p>
+ </div></section>
+
+ <section class="qa"><h2>Test yours this week</h2><div>
+  <ol>
+   <li><strong>Export your most important object types.</strong> Use the Data consistent format, put the date in the file name, and keep the files outside Jira.</li>
+   <li><strong>Delete one object you don't need, and try to get it back.</strong> Pick one that a few others point to.</li>
+   <li><strong>Then open the ones that pointed to it.</strong> If the field is still empty, that's the part your backup doesn't cover.</li>
+  </ol>
+ </div></section>
+
+ <p class="note">I read Atlassian's pages on 31 December 2026, and they can change. The $7,000 is Atlassian's estimate, not a quote. I make AssetsVault, one of the apps in the fifth group. Written by Jamal Badran, 31 December 2026.</p>
+</div></main>
+
+<section class="last"><div class="w">
+ <div><h2>A snapshot every night, inside your own site</h2><p>That's what AssetsVault does. It isn't on the Atlassian Marketplace yet. Leave your email, and I'll write to you when it is.</p></div>
+ <form id="form" novalidate><label class="sr" for="e">Work email</label><div class="f"><input type="email" id="e" name="email" autocomplete="email" placeholder="you@company.com" required><button class="btn" type="submit">Tell me</button></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="said" role="status" hidden></p><p class="promise">You'll only hear from me about this tool. Reply "stop" and I'll delete your address.</p></form>
+</div></section>
+
+<footer><div class="w"><a class="brand" href="/assets/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="av-bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#006644"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs><rect width="512" height="512" rx="108" fill="url(#av-bg2)"/><path d="M256 84 L394 136 V254 C394 342 332 406 256 434 C180 406 118 342 118 254 V136 Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/><line x1="256" y1="184" x2="190" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="256" y1="184" x2="322" y2="292" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/><line x1="190" y1="292" x2="322" y2="292" stroke="#ABF5D1" stroke-width="10" stroke-linecap="round"/><circle cx="256" cy="184" r="28" fill="#FFFFFF"/><circle cx="190" cy="292" r="24" fill="#ABF5D1"/><circle cx="322" cy="292" r="24" fill="#FFFFFF"/><circle cx="256" cy="184" r="10" fill="#006644"/></svg>AssetsVault</a><p>AssetsVault is an independent product and isn't affiliated with Atlassian. Jira and Atlassian are trademarks of Atlassian. <a href="/assets/privacy/">Privacy</a></p></div></footer>
+
+<script>
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbzP5AhnAVfrNn12XD1T1laJeMgO8rWZfNqHBPfe9c6JskoXX_5tmq4MH16lGr0nGdA/exec"; // Google Apps Script, see form.gs
+const cases = [[[["n", "No"], ["s", "By hand"], ["s", "By hand"], ["s", "Depends"], ["y", "Yes"]], "Nothing pointed to it, so this is the easy case. All you need is its old values."], [[["n", "No"], ["s", "By hand"], ["s", "By hand"], ["s", "Depends"], ["s", "Ask first"]], "The supplier is one row. The work is in every laptop that named it."], [[["n", "No"], ["y", "Yes"], ["s", "Objects only"], ["s", "Depends"], ["s", "Ask first"]], "You want Jira, the tickets and Assets back together. One of the five is built for that."]];
+const chips = [...document.querySelectorAll(".k")], why = document.getElementById("why");
+document.querySelectorAll("input[name=s]").forEach(r => r.addEventListener("change", () => {
+  const [marks, text] = cases[+r.value];
+  marks.forEach(([c, t], i) => { chips[i].className = "k " + c; chips[i].textContent = t }); why.textContent = text }));
+
+document.getElementById("form").addEventListener("submit", async ev => {
+  ev.preventDefault(); const F = ev.target, e = document.getElementById("e"), out = F.querySelector(".said"); out.hidden = false;
+  if (!e.checkValidity()) { out.textContent = "Enter a full email address, like you@company.com."; e.focus(); return }
+  const d = new FormData(F); d.set("field", "(backup page)"); d.set("tickets", ""); out.textContent = "Sending";
+  try { const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(d) }); const j = await r.json(); if (!j.ok) throw 0; F.querySelector(".f").hidden = true; out.textContent = "Thank you. I'll write to " + e.value + " when it's there." }
+  catch { out.textContent = "Your email wasn't saved. Try again, or write to hello@jamalbadran.com." }
+});
+</script>
+</body>
+</html>
